@@ -319,4 +319,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભારત સરકારે ૧૯૭૧માં MTP ને કાયદેસરતા આપી હતી. આ કાયદાને ૨૦૧૭માં વધુ કડક બનાવ્યો જેથી ગેરકાયદેસર રીતે થતી માદા ભ્રૂણ હત્યા (Female Foeticide) ને રોકી શકાય અને લિંગ ભેદભાવ નાબૂદ કરી સ્ત્રી-પુરુષના રેશિયોમાં સંતુલન લાવી શકાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1971 નો Law + 2017 નું Amendment = દીકરી બચાવો!</p></div>"
     }
   ]
+},
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "આનુવંશિકતા અને ભિન્નતાના સિદ્ધાંતો",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "આનુવંશિકતા અને ભિન્નતા વચ્ચેનો પાયાનો તફાવત જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આનુવંશિકતા એ એવી પ્રક્રિયા છે જેના દ્વારા લક્ષણો પિતૃઓમાંથી સંતતિમાં ઉતરી આવે છે. જ્યારે ભિન્નતા એ સંતતિઓ તેમના પિતૃઓથી જે બાબતોમાં જુદી પડે છે તે માપદંડ છે. આનુવંશિકતા સાતત્ય જાળવે છે, જ્યારે ભિન્નતા નવીનતા લાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આ' થી આનુવંશિકતા (આવે છે - લક્ષણો), 'ભિ' થી ભિન્નતા (ભિન્ન એટલે કે અલગ પડવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "મેન્ડલે પ્રયોગો માટે વટાણાના છોડની પસંદગી કેમ કરી? કોઈપણ બે કારણો આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) વટાણાના છોડમાં સ્પષ્ટ જોઈ શકાય તેવા વિરોધાભાસી લક્ષણો (જેમ કે ઊંચા-નીચા છોડ) પ્રાપ્ય હતા. (2) વટાણાનો છોડ એકવર્ષાયુ હોવાથી ટૂંકા સમયમાં અનેક પેઢીઓનો અભ્યાસ શક્ય હતો. વળી, તેમાં કુદરતી સ્વ-પરાગનયન અને કૃત્રિમ પર-પરાગનયન સરળતાથી થઈ શકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ટૂંકા ગાળે વધુ પરિણામ' - વટાણા = Easy Match (સરળ પરાગનયન) + Short Life.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "કસોટી સંકરણ (Test Cross) એટલે શું? તેનું મહત્વ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે અજ્ઞાત જનીન પ્રકાર ધરાવતા પ્રભાવી સ્વરૂપ પ્રકારના છોડનું સંકરણ તેના પ્રચ્છન્ન પિતૃ સાથે કરવામાં આવે, તેને કસોટી સંકરણ કહે છે. તેનું મહત્વ: આ પ્રયોગ દ્વારા જે-તે છોડ સમયુગ્મી છે કે વિષમયુગ્મી તે જાણી શકાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Unknown (F1) x Recessive (પ્રચ્છન્ન) = Test Cross (જનીન પ્રકાર જાણવાની ચાવી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "અપૂર્ણ પ્રભુતા (Incomplete Dominance) ઉદાહરણ આપી સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે F1 પેઢીના સંતતિનો સ્વરૂપ પ્રકાર બેમાંથી એકપણ પિતૃને મળતો ન હોય અને બંનેની વચ્ચેનો હોય, તેને અપૂર્ણ પ્રભુતા કહે છે. દા.ત., સ્નેપડ્રેગન (Snapdragon) માં લાલ પુષ્પ (RR) અને સફેદ પુષ્પ (rr) વચ્ચે સંકરણ કરાવતા F1 પેઢીમાં ગુલાબી (Rr) પુષ્પો મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાલ + સફેદ = ગુલાબી (મિક્સ કલર = અપૂર્ણ પ્રભુતા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "સહ-પ્રભુતા (Co-dominance) એટલે શું? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે F1 પેઢીમાં બંને પિતૃઓના લક્ષણો સમાન રીતે અભિવ્યક્ત થાય, તેને સહ-પ્રભુતા કહે છે. માનવમાં ABO રુધિરજૂથમાં AB રુધિરજૂથ એ સહ-પ્રભુતાનું ઉત્તમ ઉદાહરણ છે, જ્યાં IA અને IB બંને જનીનો પોતાની અસર દર્શાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સાથે સાથે' - AB બ્લડ ગ્રુપમાં A અને B બંને રાજા (પ્રભાવી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "બહુવિકલ્પિ કારકો (Multiple Alleles) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સામાન્ય રીતે એક લક્ષણ માટે બે જનીન (કારકો) જવાબદાર હોય છે, પરંતુ જ્યારે કોઈ એક જ લક્ષણનું નિયંત્રણ બે થી વધારે કારકો દ્વારા થતું હોય, ત્યારે તેને બહુવિકલ્પિ કારકો કહે છે. ઉદાહરણ: માનવમાં ABO રુધિરજૂથનું નિયંત્રણ કરતા ત્રણ કારકો IA, IB અને i છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 લક્ષણ + 3 કારક = Multi (બહુ) વિકલ્પ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિશ્લેષણનો નિયમ (Law of Segregation) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જનનકોષોના નિર્માણ દરમિયાન, કારકોની જોડના સભ્યો એકબીજાથી અલગ (વિશ્લેષિત) થાય છે અને દરેક જનનકોષ બેમાંથી માત્ર એક જ કારક પ્રાપ્ત કરે છે. આ નિયમને 'જનનકોષોની શુદ્ધતાનો નિયમ' પણ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભેગા રહો પણ બાળકો (જનનકોષ) વખતે 'જુદા' પડો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "પ્લીઓટ્રોપી (Pleiotropy) એટલે શું? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે એક સિંગલ જનીન એક કરતા વધુ દેહધાર્મિક અથવા સ્વરૂપલક્ષી અસરો દર્શાવે, ત્યારે તેને પ્લીઓટ્રોપિક જનીન કહે છે. ઉદાહરણ: ફિનાઈલકીટોન્યુરિયા (PKU) રોગ, જેમાં એક જનીનની ખામીથી માનસિક મંદતા અને વાળ/ત્વચાના રંજકદ્રવ્યોમાં ઘટાડો જેવી અનેક અસરો જોવા મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1 જનીન = Many અસરો (One man army effect).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "આનુવંશિકતાનો રંગસૂત્રીય સિદ્ધાંત કોણે આપ્યો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સટન અને બોવરી (Sutton and Boveri) એ 1902 માં આનુવંશિકતાનો રંગસૂત્રીય સિદ્ધાંત રજૂ કર્યો હતો. તેમણે જણાવ્યું કે રંગસૂત્રો અને જનીનો બંને જોડીમાં હોય છે અને અર્ધસૂત્રણ દરમિયાન તેઓ સમાન વર્તણૂક દર્શાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સટન-બોવરી' - રંગસૂત્રોની જોડી (Chromosomal pair).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "થોમસ હન્ટ મોર્ગને પ્રયોગો માટે ડ્રોસોફિલા મેલાનોગાસ્ટર કેમ પસંદ કરી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) તેમને પ્રયોગશાળામાં સાદા કૃત્રિમ માધ્યમ પર ઉછેરી શકાય છે. (2) તેમનું જીવનચક્ર ટૂંકું (આશરે 2 અઠવાડિયા) છે. (3) એક જ મૈથુનથી મોટી સંખ્યામાં સંતતિઓ પેદા થાય છે અને નર-માદા સ્પષ્ટ રીતે ઓળખી શકાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ફળમાખી' - Fast Life + Easy Sex Identification.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "સંલગ્નતા (Linkage) અને પુનઃસંયોજન (Recombination) ની વ્યાખ્યા આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સંલગ્નતા: એક જ રંગસૂત્ર પર આવેલા જનીનો ભૌતિક રીતે જોડાયેલા રહેવાની અને સાથે વારસામાં ઉતરવાની વૃત્તિ ધરાવે તેને સંલગ્નતા કહે છે. પુનઃસંયોજન: લક્ષણોના પિતૃ સંયોજન સિવાયના નવા બિન-પિતૃ જનીન સંયોજનો પેદા થવાની પ્રક્રિયાને પુનઃસંયોજન કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંલગ્નતા = ફેવિકોલ જેવી પકડ; પુનઃસંયોજન = નવું મિક્સિંગ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "પક્ષીઓમાં લિંગ નિશ્ચયન સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પક્ષીઓમાં ZW પ્રકારનું લિંગ નિશ્ચયન જોવા મળે છે. અહીં માદા વિષમયુગ્મી (ZW) હોય છે અને નર સમયુગ્મી (ZZ) હોય છે. એટલે કે પક્ષીઓમાં સંતતિનું લિંગ માદા દ્વારા ઉત્પન્ન થતા અંડકોષ પર આધારિત છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Humans (XY Male) vs Birds (ZW Female) - ઉલટું તંત્ર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "મધમાખીમાં એકકીય-દ્વિકીય (Haplo-diploid) લિંગ નિશ્ચયન એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મધમાખીમાં ફલિત અંડકોષમાંથી માદા (રાણી કે કામદાર - 32 રંગસૂત્રો) બને છે, જે દ્વિકીય છે. જ્યારે અફલિત અંડકોષમાંથી અસંયોગીજનન દ્વારા નર (ડ્રોન - 16 રંગસૂત્રો) બને છે, જે એકકીય છે. આથી તેને એકકીય-દ્વિકીય તંત્ર કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લગ્ન થાય તો માદા (32), કુંવારા રહે તો નર (16).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "હિમોફીલિયા રોગમાં પુરુષો શા માટે વધુ ભોગ બને છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હિમોફીલિયા એ X-સંલગ્ન પ્રચ્છન્ન રોગ છે. પુરુષોમાં માત્ર એક જ X રંગસૂત્ર (XY) હોવાથી જો તે ક્ષતિગ્રસ્ત હોય તો રોગ દેખાય છે. સ્ત્રીઓમાં બે X રંગસૂત્રો (XX) હોવાથી રોગ થવા માટે બંને X ક્ષતિગ્રસ્ત હોવા જરૂરી છે, જે બહુ ઓછું જોવા મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્ત્રીઓ પાસે 'બેકઅપ' X છે, પુરુષો પાસે નથી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "સિકલ સેલ એનિમિયામાં જનીનિક ફેરફાર શું હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હિમોગ્લોબિનની બીટા (β) ગ્લોબિન શૃંખલાના છઠ્ઠા સ્થાને આવેલા એમીનો એસિડ ગ્લુટામિક એસિડનું સ્થાન વેલાઇન (Valine) દ્વારા લેવામાં આવે છે. આ ફેરફાર DNA માં GAG ને બદલે GUG થવાને કારણે થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 6th position - Glu out, Val in! (GAG -> GUG).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "ફિનાઈલકીટોન્યુરિયા (PKU) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ એક દેહધાર્મિક ખામી છે જેમાં 'ફિનાઈલ એલેનીન હાઈડ્રોક્સિલેઝ' ઉત્સેચકની ઉણપ હોય છે. આથી ફિનાઈલ એલેનીનનું રૂપાંતર ટાયરોસીનમાં થતું નથી અને તે ફિનાઈલ પાયરુવિક એસિડમાં ફેરવાય છે, જે મગજમાં જમા થઈ માનસિક મંદતા લાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: PKU = No Enzyme = પાયરુવિક એસિડનો જમાવડો = મગજ જામ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "ડાઉન્સ સિન્ડ્રોમ (Down's Syndrome) ના લક્ષણો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) ટૂંકું કદ અને ગોળ માથું. (2) ખાંચાયુક્ત જીભ અને આંશિક ખુલ્લું મોઢું. (3) હથેળી પહોળી અને વિશિષ્ટ ગડીયુક્ત. (4) શારીરિક અને માનસિક વિકાસ રુંધાયેલો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 21મી ટ્રાયસોમી = મંગોલિઝમ (ટુંકું કદ + ગોળ મોં).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "ક્લાઈનફેલ્ટર્સ સિન્ડ્રોમ (Klinefelter's Syndrome) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ ખામી પુરુષોમાં વધારાના X રંગસૂત્રને કારણે (47, XXY) થાય છે. આવી વ્યક્તિ પુરુષ હોવા છતાં સ્ત્રીલક્ષી લક્ષણો ધરાવે છે, જેમ કે સ્તનનો વિકાસ (Gynaecomastia). તેઓ વંધ્ય હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: XXY = 'Extra X' = મેલ માં ફીમેલ લક્ષણો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ટર્નર્સ સિન્ડ્રોમ (Turner's Syndrome) વિશે ટૂંકમાં જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્ત્રીઓમાં એક X રંગસૂત્રની ગેરહાજરીને કારણે (45, XO) આ ખામી સર્જાય છે. આવી સ્ત્રીઓ વંધ્ય હોય છે કારણ કે અંડાશય અલ્પવિકસિત હોય છે. અન્ય ગૌણ જાતીય લક્ષણોનો પણ અભાવ હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: XO = One X missing (45 Chromosomes).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "બહુજનીનિક આનુવંશિકતા (Polygenic Inheritance) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે કોઈ એક લક્ષણનું નિયંત્રણ ત્રણ કે તેથી વધુ જનીનો દ્વારા થતું હોય, ત્યારે તેને બહુજનીનિક આનુવંશિકતા કહે છે. તેમાં પર્યાવરણની અસર પણ જોવા મળે છે. ઉદાહરણ: મનુષ્યમાં ત્વચાનો રંગ અને ઊંચાઈ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મેની જીન્સ' -> 'વન કેરેક્ટર' (Skin Color).</p></div>"
+    }
+  ]
 }

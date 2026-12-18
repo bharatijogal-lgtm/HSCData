@@ -426,4 +426,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે કોઈ એક લક્ષણનું નિયંત્રણ ત્રણ કે તેથી વધુ જનીનો દ્વારા થતું હોય, ત્યારે તેને બહુજનીનિક આનુવંશિકતા કહે છે. તેમાં પર્યાવરણની અસર પણ જોવા મળે છે. ઉદાહરણ: મનુષ્યમાં ત્વચાનો રંગ અને ઊંચાઈ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મેની જીન્સ' -> 'વન કેરેક્ટર' (Skin Color).</p></div>"
     }
   ]
+},
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "આનુવંશિકતાનો આણ્વીય આધાર",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "ન્યુક્લિઓટાઇડના ત્રણ ઘટકો કયા છે? અને DNA તથા RNA માં જોવા મળતી શર્કરાના નામ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ન્યુક્લિઓટાઇડના ત્રણ ઘટકો છે: (1) નાઈટ્રોજન બેઝ, (2) પેન્ટોઝ શર્કરા અને (3) ફોસ્ફેટ જૂથ. DNA માં 'ડીઓક્સિરીબોઝ' શર્કરા હોય છે, જ્યારે RNA માં 'રીબોઝ' શર્કરા જોવા મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શોર્ટકટ 'PSB' યાદ રાખો. P = Phosphate, S = Sugar, B = Base. DNA માટે D (Deoxy) અને RNA માટે R (Ribose).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ચાર્ગાફનો નિયમ (Chargaff's Rule) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એર્વિન ચાર્ગાફના નિયમ મુજબ, બેવડી કુંતલમય DNA રચનામાં એડેનીન (A) અને થાઈમીન (T) નું પ્રમાણ સમાન હોય છે, તેમજ ગ્વાનીન (G) અને સાયટોસીન (C) નું પ્રમાણ પણ સમાન હોય છે. અર્થાત [A+G] = [T+C], એટલે કે પ્યુરીન અને પિરિમીડીનનું પ્રમાણ હંમેશા 1:1 રહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'AT-GC' યાદ રાખો. A હંમેશા T સાથે અને G હંમેશા C સાથે જોડી બનાવે. (A=T, G≡C)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "ન્યુક્લિઓસોમ (Nucleosome) ની રચના સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ધનભારિત હિસ્ટોન અષ્ટક (Histone Octamer) ની ફરતે ઋણભારિત DNA વીંટળાયેલું હોય છે, આ રચનાને ન્યુક્લિઓસોમ કહે છે. એક લાક્ષણિક ન્યુક્લિઓસોમ આશરે 200 bp (Base pairs) ધરાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ન્યુક્લિઓસોમ = દડો (હિસ્ટોન અષ્ટક) + દોરી (DNA). દોરી ઋણ (-) અને દડો ધન (+) ચાર્જ ધરાવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "ગ્રીફિથના પ્રયોગમાં 'રૂપાંતરિત સિદ્ધાંત' (Transforming Principle) શું હતો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફ્રેડરિક ગ્રીફિથે જોયું કે ગરમીથી મૃત કરાયેલ S-સ્ટ્રેઈન બેક્ટેરિયામાંથી કોઈ પદાર્થ જીવંત R-સ્ટ્રેઈનમાં સ્થાનાંતરિત થયો હતો, જેણે R-સ્ટ્રેઈનને ઝેરી S-સ્ટ્રેઈનમાં રૂપાંતરિત કર્યા. આ પદાર્થને તેમણે 'રૂપાંતરિત સિદ્ધાંત' કહ્યો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: R (Rough/Safe) માંથી S (Smooth/Killer) બનવું એટલે રૂપાંતરણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "RNA શા માટે DNA કરતા ઓછું સ્થાયી (Stable) છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) RNA માં રીબોઝ શર્કરાના 2'-OH સ્થાને ક્રિયાશીલ જૂથ હોય છે, જે તેને ઝડપથી વિઘટનશીલ બનાવે છે. (2) RNA માં યુરેસિલ (U) હોય છે, જ્યારે DNA માં વધુ સ્થાયી થાઈમીન (T) હોય છે. આથી RNA રાસાયણિક રીતે વધુ સક્રિય અને અસ્થાયી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: RNA પાસે 2'-OH છે (વધુ નખરાં/ક્રિયાશીલતા), DNA પાસે 'H' છે (શાંત/સ્થિર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "DNA સ્વયંજનન 'અર્ધ-રૂઢિગત' (Semi-conservative) છે તેમ કોણે સાબિત કર્યું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મેથ્યુ મેસેલસન અને ફ્રેન્કલીન સ્ટાલ (1958) એ E. coli બેક્ટેરિયા પર પ્રયોગ કરીને સાબિત કર્યું કે DNA સ્વયંજનન અર્ધ-રૂઢિગત છે. તેમણે ભારે નાઈટ્રોજન (15N) અને હલકા નાઈટ્રોજન (14N) આઈસોટોપ્સનો ઉપયોગ કર્યો હતો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'M & S' ટ્રીક: M-Meselson, S-Stahl. યાદ રાખો: N15 થી N14 તરફ ગતિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "લેગિંગ સ્ટ્રેન્ડ (Lagging Strand) પર ઓકાઝાકી ટુકડાઓ શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> DNA સ્વયંજનન દરમિયાન, 3'→5' ટેમ્પલેટ પર નવો DNA ટ્રેન્ડ નાના-નાના ટુકડાઓમાં બને છે કારણ કે DNA પોલીમરેઝ માત્ર 5'→3' દિશામાં જ કામ કરે છે. આ ટુકડાઓને ઓકાઝાકી ટુકડાઓ કહે છે, જેને બાદમાં DNA લાઈગેઝ વડે જોડવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાઈગેઝ (Ligase) = ગુંદર (Glue). જે ટુકડાઓને જોડે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "પ્રત્યાંકન એકમ (Transcription Unit) ના ત્રણ મુખ્ય ભાગોના નામ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રત્યાંકન એકમના ત્રણ મુખ્ય ભાગો છે: (1) પ્રમોટર (Promoter) - શરૂઆતનું સ્થાન, (2) બંધારણીય જનીન (Structural Gene) - જેનું પ્રત્યાંકન થાય છે, અને (3) સમાપ્તી (Terminator) - પ્રક્રિયા પૂર્ણ થવાનું સ્થાન.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: PST યાદ રાખો: P (Start), S (Body), T (End).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "એક્ઝોન્સ (Exons) અને ઇન્ટ્રોન્સ (Introns) વચ્ચેનો તફાવત આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એક્ઝોન્સ એ DNA ના એવા ક્રમ છે જે પરિપક્વ RNA માં જોવા મળે છે અને પ્રોટીન સંશ્લેષણ માટે સંકેત આપે છે (Expressed sequence). ઇન્ટ્રોન્સ એ બિન-જરૂરી ક્રમ છે જે પરિપક્વ RNA માંથી સ્પ્લાઈસિંગ દ્વારા દૂર કરવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Exons = 'Expressed' (કામનું), Introns = 'Interruption' (નકામું/કચરો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "RNA સ્પ્લાઈસિંગ (Splicing) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સુકોષકેન્દ્રી સજીવોમાં પ્રાથમિક પ્રત્યાંકિત RNA (hnRNA) માંથી ઇન્ટ્રોન્સને દૂર કરવાની અને એક્ઝોન્સને નિશ્ચિત ક્રમમાં જોડવાની પ્રક્રિયાને સ્પ્લાઈસિંગ કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્પ્લાઈસિંગ = એડિટિંગ. વધારાનો સીન (Intron) કાઢી નાખવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "જનીન સંકેતના કોઈપણ બે લક્ષણો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) ત્રિ-અક્ષરી સંકેત: જનીન સંકેત ત્રણ નાઈટ્રોજન બેઝનો બનેલો હોય છે (દા.ત. AUG). (2) સાર્વત્રિકતા: એક જ સંકેત બેક્ટેરિયાથી લઈને મનુષ્ય સુધી સમાન એમિનો એસિડનું સૂચન કરે છે (દા.ત. UUU ફિનાઈલ એલેનીન માટે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Tri-Uni' ટ્રીક: Tri = Triplet, Uni = Universal.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "પ્રારંભિક સંકેત (Initiation Codon) અને સમાપ્તિ સંકેત (Stop Codons) જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રારંભિક સંકેત: AUG (તે મિથિયોનીન માટે સંકેત આપે છે). સમાપ્તિ સંકેતો (Stop Codons): UAA, UAG અને UGA છે, જે કોઈ એમિનો એસિડ માટે સંકેત આપતા નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Stop Codons માટે: U Are Away (UAA), U Are Gone (UAG), U Go Away (UGA).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "t-RNA ને 'એડેપ્ટર અણુ' (Adapter Molecule) શા માટે કહેવાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કારણ કે t-RNA એક છેડેથી m-RNA પરના જનીન સંકેતને વાંચે છે (Anticodon loop દ્વારા) અને બીજા છેડેથી તે ચોક્કસ એમિનો એસિડને પકડીને લાવે છે. આ બે અલગ-અલગ કાર્યોને જોડતો હોવાથી તેને એડેપ્ટર કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: t-RNA = ટ્રાન્સલેટર. જે ભાષા (Code) ને એમિનો એસિડમાં ફેરવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "ભાષાંતર (Translation) માં એમિનો એસિલેશન (Charging of tRNA) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એમિનો એસિડ એટીપી (ATP) ની હાજરીમાં સક્રિય થાય છે અને તેમના સંબંધિત t-RNA સાથે જોડાય છે. આ પ્રક્રિયાને t-RNA નું એમિનો એસિલેશન અથવા t-RNA નું ચાર્જિંગ કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચાર્જિંગ = ATP + Amino Acid + tRNA. જેમ મોબાઈલ ચાર્જ કરવા પાવર જોઈએ, તેમ tRNA ને એમિનો એસિડ ઉપાડવા ATP જોઈએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "લેક ઓપેરોન (Lac Operon) માં પ્રેરક (Inducer) તરીકે કોણ કાર્ય કરે છે? તેનું કાર્ય શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લેક્ટોઝ (અથવા એલો-લેક્ટોઝ) પ્રેરક તરીકે કાર્ય કરે છે. તે નિગ્રાહક (Repressor) પ્રોટીન સાથે જોડાઈને તેને નિષ્ક્રિય કરે છે, જેથી RNA પોલીમરેઝ પ્રમોટર સાથે જોડાઈ શકે અને જનીન અભિવ્યક્તિ શરૂ થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લેક્ટોઝ = ચાવી. જે નિગ્રાહક નામના તાળાને ખોલે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "હ્યુમન જીનોમ પ્રોજેક્ટ (HGP) ના કોઈ પણ બે મુખ્ય હેતુઓ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) માનવ DNA ના આશરે 20,000 થી 25,000 બધા જ જનીનોની ઓળખ કરવી. (2) માનવ DNA બનાવતા 3 બિલિયન રાસાયણિક બેઝ જોડીઓના ક્રમ નિર્ધારિત કરવા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: HGP = માનવ શરીરની બ્લુપ્રિન્ટ તૈયાર કરવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "DNA ફિંગરપ્રિન્ટિંગમાં VNTR નું મહત્વ શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> VNTR (Variable Number of Tandem Repeats) એ સેટેલાઈટ DNA નો એક પ્રકાર છે. દરેક વ્યક્તિમાં તેના પુનરાવર્તિત એકમોની સંખ્યા અલગ-અલગ હોય છે, જે વ્યક્તિગત ઓળખ માટે આધાર પૂરો પાડે છે. તે DNA ફિંગરપ્રિન્ટિંગમાં પ્રોબ (Probe) તરીકે વપરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: VNTR = કુદરતી બારકોડ. જે દરેકનો અલગ હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "સેન્ટ્રલ ડોગ્મા (Central Dogma) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફ્રાન્સિસ ક્રિક દ્વારા રજૂ કરાયેલ આ સિદ્ધાંત મુજબ, આનુવંશિક માહિતીનો પ્રવાહ એક જ દિશામાં વહે છે: DNA → RNA → પ્રોટીન. (DNA માંથી RNA બનવાની ક્રિયા પ્રત્યાંકન અને RNA માંથી પ્રોટીન બનવાની ક્રિયા ભાષાંતર છે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: D-R-P યાદ રાખો. DNA (Master) -> RNA (Messenger) -> Protein (Work).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "m-RNA પર જોવા મળતા UTR (Untranslated Regions) નું કાર્ય શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> UTR એ m-RNA ના એવા ભાગો છે જે ભાષાંતર પામતા નથી (5' છેડે પ્રારંભિક સંકેત પહેલા અને 3' છેડે સમાપ્તિ સંકેત પછી). તેઓ કાર્યક્ષમ ભાષાંતર પ્રક્રિયા માટે જરૂરી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: UTR = 'બોર્ડર ગાર્ડ્સ'. જે પ્રોટીન બનવાની સીમા નક્કી કરે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "SNP (Single Nucleotide Polymorphism) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> માનવમાં લગભગ 1.4 મિલિયન સ્થાનો પર માત્ર એક જ નાઈટ્રોજન બેઝ (Single base) માં તફાવત જોવા મળે છે, તેને SNP (Snips) કહે છે. આ માહિતી રોગોના સંશોધન અને માનવ ઇતિહાસ જાણવા માટે ઉપયોગી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Single = એક, Nucleotide = બેઝ, Poly = ઘણા. એટલે કે એક બેઝમાં આવતી વિવિધતા.</p></div>"
+    }
+  ]
 }

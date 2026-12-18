@@ -105,4 +105,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઘાસના કુળમાં (એકદળી વનસ્પતિમાં) બીજમાં આવેલા એકમાત્ર ઢાલ આકારના બીજપત્રને વરુથિકા કહે છે. તે ભ્રૂણધરીની એક બાજુએ (પાર્શ્વ બાજુએ) ગોઠવાયેલું હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વરુથિકા = ઢાલ (Shield) જેવું એકદળી બીજપત્ર.</p></div>"
     }
   ]
+},
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "માનવ પ્રજનન",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વૃષણકોથળીનું મુખ્ય કાર્ય જણાવો અને શુક્રપિંડનું સ્થાન શરીરની બહાર કેમ હોય છે તે સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શુક્રપિંડો ઉદરગુહાની બહાર વૃષણકોથળીમાં આવેલા હોય છે. શુક્રકોષજનન માટે શરીરના સામાન્ય તાપમાન (37°C) કરતા 2 થી 2.5°C નીચું તાપમાન જરૂરી છે. વૃષણકોથળી આ નીચું તાપમાન જાળવી રાખીને શુક્રકોષોના નિર્માણમાં મદદ કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વૃષણકોથળી = કુદરતી એસી (AC), જે શુક્રકોષોને ઠંડક આપી જીવંત રાખે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "શુક્રપિંડની શુક્રઉત્પાદક નલિકામાં જોવા મળતા બે પ્રકારના કોષો અને તેના કાર્યો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શુક્રઉત્પાદક નલિકાની અંદરની દીવાલમાં બે પ્રકારના કોષો હોય છે: (1) નર જનનકોષો (આદિશુક્રકોષો): જે અર્ધીકરણ દ્વારા શુક્રકોષો ઉત્પન્ન કરે છે. (2) સર્ટોલી કોષો: જે જનનકોષોને પોષણ પૂરું પાડે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સર્ટોલી = સર્વિસ (Service/Nutrition), જે શુક્રકોષોને જમાડે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "લેડિંગના કોષો (Leydig cells) ક્યાં આવેલા હોય છે? તેનું કાર્ય લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લેડિંગના કોષો શુક્રઉત્પાદક નલિકાઓની બહારના આંતરાલીય અવકાશમાં આવેલા હોય છે. તેમનું મુખ્ય કાર્ય નર જાતીય હોર્મોન 'એન્ડ્રોજન્સ' (ટેસ્ટોસ્ટેરોન)નું સંશ્લેષણ અને સ્ત્રાવ કરવાનું છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: L for Leydig, L for Location (Outside tubules), T for Testosterone.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "નર સહાયક પ્રજનન ગ્રંથિઓના નામ આપી, તેના સ્ત્રાવ (સેમિનલ પ્લાઝમા) ના ઘટકો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નર સહાયક ગ્રંથિઓમાં એક જોડ શુક્રાશય, એક પ્રોસ્ટેટ ગ્રંથિ અને એક જોડ બલ્બોયુરેથ્રલ ગ્રંથિનો સમાવેશ થાય છે. આ ગ્રંથિઓનો સ્ત્રાવ 'સેમિનલ પ્લાઝમા' બનાવે છે, જે ફ્રુક્ટોઝ, કેલ્શિયમ અને ચોક્કસ ઉત્સેચકોથી સભર હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'SPB' યાદ રાખો: Seminal, Prostate, Bulbourethral. મુખ્ય ખોરાક: ફ્રુક્ટોઝ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "માદા પ્રજનનતંત્રમાં અંડવાહિનીના ત્રણ ભાગોના નામ ક્રમમાં જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અંડપિંડની નજીકથી ગર્ભાશય તરફના ક્રમમાં અંડવાહિનીના ભાગો: (1) અંડવાહિની નિવાપ (Infundibulum) - ફિમ્બ્રી ધરાવે છે. (2) તુંબિકા (Ampulla) - પહોળો ભાગ. (3) ઈસ્થમસ (Isthmus) - સાંકડો ભાગ જે ગર્ભાશય સાથે જોડાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'IAI' ક્રમ: Infundibulum -> Ampulla -> Isthmus.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ગર્ભાશયની દીવાલના ત્રણ સ્તરોના નામ અને કાર્ય જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) પેરિમેટ્રિયમ: સૌથી બહારનું પાતળું સ્તર. (2) માયોમેટ્રિયમ: મધ્યનું જાડું સ્નાયુબદ્ધ સ્તર, જે પ્રસવ દરમિયાન મજબૂત સંકોચન પ્રેરે છે. (3) એન્ડોમેટ્રિયમ: અંદરનું ગ્રંથિમય સ્તર, જે ઋતુચક્ર દરમિયાન ફેરફારો અનુભવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: M for Myometrium, M for Muscle (Contraction). E for Endo, E for Every month change.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "તફાવત આપો: સ્પર્મિયોજીનેસીસ (Spermiogenesis) અને સ્પર્મિયેશન (Spermiation).",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્પર્મિયોજીનેસીસ: પ્રશુક્રકોષોમાંથી રૂપાંતરણ પામી શુક્રકોષ બનવાની ક્રિયા. સ્પર્મિયેશન: શુક્રકોષો સર્ટોલી કોષોમાંથી મુક્ત થઈ શુક્રઉત્પાદક નલિકાના પોલાણમાં આવવાની ક્રિયા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Genesis = બનવું, Ation = બહાર આવવું (Exit).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "શુક્રકોષના શીર્ષ (Head) ની રચના સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શુક્રકોષનું શીર્ષ લંબગોળ હોય છે, જેમાં એક મોટું એકકીય (n) કોષકેન્દ્ર આવેલું હોય છે. શીર્ષના અગ્ર છેડે ટોપી જેવી રચના હોય છે જેને 'શુક્રાગ્ર' (Acrosome) કહે છે. તે અંડકોષને ફલિત કરવામાં મદદ કરતા ઉત્સેચકો ધરાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શુક્રાગ્ર = એન્ટ્રી ગેટ પાસ (Entry Pass for Egg).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "શુક્રકોષના મધ્ય ભાગ (Middle piece) નું મહત્વ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શુક્રકોષના મધ્ય ભાગમાં અસંખ્ય કણાભસૂત્રો આવેલા હોય છે. આ કણાભસૂત્રો શુક્રકોષની પૂંછડીના હલનચલન માટે જરૂરી ઉર્જા (ATP) પૂરી પાડે છે, જેથી શુક્રકોષ ગતિશીલતા મેળવી ફલન માટે અંડકોષ સુધી પહોંચી શકે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મધ્ય ભાગ = શુક્રકોષનું પાવર હાઉસ (Powerhouse).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "શુક્રકોષજનન પર અસર કરતા હોર્મોન્સ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) GnRH: હાઇપોથેલેમસમાંથી સ્ત્રવે છે. (2) LH: લેડિંગ કોષો પર કાર્ય કરી એન્ડ્રોજન્સનો સ્ત્રાવ પ્રેરે છે. (3) FSH: સર્ટોલી કોષો પર કાર્ય કરી શુક્રકોષજનનમાં મદદરૂપ પરિબળોનો સ્ત્રાવ પ્રેરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: L with L (LH - Leydig), S with S (FSH - Sertoli).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "મેનાર્ક (Menarche) અને મેનોપોઝ (Menopause) વચ્ચેનો ભેદ સ્પષ્ટ કરો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મેનાર્ક: યૌવનના આરંભે (Puberty) થતા પ્રથમ ઋતુસ્ત્રાવને મેનાર્ક કહે છે. મેનોપોઝ: સ્ત્રીમાં આશરે 50 વર્ષની ઉંમરે ઋતુચક્ર કાયમી ધોરણે બંધ થઈ જવાની ક્રિયાને મેનોપોઝ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Arche = આરંભ (Start), Pause = અટકવું (Stop).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "ઋતુચક્રના લ્યુટિયલ તબક્કા (Luteal Phase) માં કોર્પસ લ્યુટિયમનું કાર્ય સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અંડપાત પછી ગ્રાફિયન પુટિકાનો બાકીનો ભાગ 'કોર્પસ લ્યુટિયમ' માં ફેરવાય છે. તે મોટા જથ્થામાં 'પ્રોજેસ્ટેરોન' હોર્મોનનો સ્ત્રાવ કરે છે, જે ગર્ભાશયના એન્ડોમેટ્રિયમને ગર્ભધારણ માટે તૈયાર અને જાળવી રાખવા માટે આવશ્યક છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Corpus Luteum = Progesterone Factory (P for Pregnancy).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "'LH Surge' એટલે શું? તેની અસર જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઋતુચક્રના મધ્યમાં (આશરે 14માં દિવસે) LH નો સ્તર તેની મહત્તમ ઊંચાઈએ પહોંચે છે, જેને LH Surge કહે છે. તેના કારણે ગ્રાફિયન પુટિકા ફાટે છે અને અંડકોષ મુક્ત થાય છે (અંડપાત/Ovulation).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: LH Surge = અંડકોષની આઝાદી (Ovulation).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "ફલન ક્યાં થાય છે? અને 'જોના પેલ્યુસીડા' (Zona Pellucida) નું કાર્ય શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફલન અંડવાહિનીના તુંબિકા-ઈસ્થમસ જોડાણ સ્થાને (Ampullary-isthmic junction) થાય છે. જ્યારે એક શુક્રકોષ અંડકોષના જોના પેલ્યુસીડાના સંપર્કમાં આવે છે, ત્યારે તે સ્તરમાં ફેરફાર કરે છે જેથી અન્ય શુક્રકોષો પ્રવેશી શકતા નથી (પોલીસ્પર્મી અટકાવે છે).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Zona Pellucida = વન વે ડોર (One entry only).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "ગર્ભકોષ્ઠી કોથળી (Blastocyst) ની રચનાના બે ભાગો સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગર્ભકોષ્ઠી કોથળીમાં કોષો બે સ્તરમાં ગોઠવાય છે: (1) પોષક કોષો (Trophoblast): બહારનું સ્તર જે એન્ડોમેટ્રિયમ સાથે જોડાય છે. (2) અંતઃ કોષસમૂહ (Inner cell mass): અંદરના કોષો જે ગર્ભ તરીકે વિભેદન પામે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Tropho = Attachment (જોડાણ), Inner = Actual Baby (ગર્ભ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "ગર્ભધારણ દરમિયાન ફક્ત જરાયુ દ્વારા જ ઉત્પન્ન થતા હોર્મોન્સના નામ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગર્ભધારણ દરમિયાન સ્ત્રીમાં ફક્ત જરાયુ દ્વારા નીચેના હોર્મોન્સ ઉત્પન્ન થાય છે: (1) hCG (હ્યુમન કોરિયોનિક ગોનાડોટ્રોપિન), (2) hPL (હ્યુમન પ્લેસેન્ટલ લેક્ટોજન). નોંધ: રિલેક્સિન પણ ગર્ભધારણના અંત ભાગમાં અંડપિંડ દ્વારા સ્ત્રવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'HHR' - hCG, hPL, Relaxin (Pregnancy indicators).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "જરાયુ (Placenta) ના કોઈપણ બે મુખ્ય કાર્યો લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) તે ગર્ભને ઓક્સિજન અને પોષક દ્રવ્યો પૂરા પાડે છે. (2) ગર્ભ દ્વારા ઉત્પન્ન થતા કાર્બન ડાયોક્સાઇડ (CO2) અને ઉત્સર્ગ દ્રવ્યોનો નિકાલ કરે છે. (3) તે અંતઃસ્ત્રાવી ગ્રંથિ તરીકે પણ કાર્ય કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જરાયુ = ગર્ભની લાઈફલાઈન (Supply + Removal).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "ત્રણ ગર્ભસ્તરોમાંથી બનતા અંગોના ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અંતઃ કોષસમૂહ ત્રણ સ્તરોમાં વિભેદન પામે છે: (1) બાહ્ય ગર્ભસ્તર (Ectoderm): ચેતાતંત્ર અને ત્વચા. (2) મધ્ય ગર્ભસ્તર (Mesoderm): સ્નાયુઓ, હૃદય, રુધિર. (3) અંતઃ ગર્ભસ્તર (Endoderm): પાચનતંત્ર અને શ્વસનતંત્રના અંગો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Ecto (Out), Meso (Middle), Endo (In).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ગર્ભ નિકાલ પરાવર્ત (Fetal Ejection Reflex) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રસવની શરૂઆત પૂર્ણ વિકસિત ગર્ભ અને જરાયુ દ્વારા ઉત્પન્ન થતા સંકેતોથી થાય છે, જે ગર્ભાશયના હળવા સંકોચન પ્રેરે છે. તેને ગર્ભ નિકાલ પરાવર્ત કહે છે. આનાથી પશ્ચ પિચ્યુટરીમાંથી 'ઓક્સિટોસિન' મુક્ત થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Baby Signal -> Oxytocin Release -> Strong Contraction.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "નવસ્તન્ય (Colostrum) એટલે શું? તેનું મહત્વ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રસવ પછીના શરૂઆતના દિવસોમાં સ્તનગ્રંથિઓમાંથી આવતા પીળાશ પડતા દૂધને નવસ્તન્ય (Colostrum) કહે છે. તેમાં પુષ્કળ પ્રમાણમાં એન્ટિબોડી (IgA) હોય છે, જે નવજાત શિશુમાં રોગપ્રતિકારક શક્તિ વિકસાવવા માટે અત્યંત જરૂરી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Colostrum = કુદરતી રસી (Natural Vaccine) - IgA.</p></div>"
+    }
+  ]
 }

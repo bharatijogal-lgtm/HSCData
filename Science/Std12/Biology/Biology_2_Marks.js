@@ -212,4 +212,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રસવ પછીના શરૂઆતના દિવસોમાં સ્તનગ્રંથિઓમાંથી આવતા પીળાશ પડતા દૂધને નવસ્તન્ય (Colostrum) કહે છે. તેમાં પુષ્કળ પ્રમાણમાં એન્ટિબોડી (IgA) હોય છે, જે નવજાત શિશુમાં રોગપ્રતિકારક શક્તિ વિકસાવવા માટે અત્યંત જરૂરી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Colostrum = કુદરતી રસી (Natural Vaccine) - IgA.</p></div>"
     }
   ]
+},
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "પ્રજનન સ્વાસ્થ્ય",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "કયા વર્ષમાં ભારતે રાષ્ટ્રીય સ્તરે પ્રજનન સ્વાસ્થ્ય પ્રાપ્ત કરવા માટે ‘કુટુંબ નિયોજન’ કાર્યક્રમ શરૂ કર્યો અને હાલમાં તે કયા નામે ઓળખાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભારતે ૧૯૫૧માં રાષ્ટ્રીય સ્તરે ‘કુટુંબ નિયોજન’ (Family Planning) કાર્યક્રમની શરૂઆત કરી હતી. હાલમાં આ કાર્યક્રમ વધુ વ્યાપક ક્ષેત્રોને આવરી લેતા ‘પ્રજનન અને બાળ સ્વાસ્થ્ય સંભાળ’ (Reproductive and Child Health Care - RCH) કાર્યક્રમ તરીકે ઓળખાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1951 (એક અને પાંચ) માં ફેમિલી પ્લાનિંગ આવ્યું, જે હવે RCH બની ગયું છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ઉલ્બજળ કસોટી (Amniocentesis) એટલે શું? તેનો દુરુપયોગ શા માટે થઈ રહ્યો છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગર્ભસ્થ શિશુની આસપાસ રહેલા ઉલ્બજળમાં રહેલા કોષોના રંગસૂત્રીય ભાત પરથી ગર્ભમાં રહેલી જનીનિક ખામીઓ જાણવાની પદ્ધતિને ઉલ્બજળ કસોટી કહે છે. તેનો દુરુપયોગ વધતા જતા માદા ભ્રૂણ હત્યાના કિસ્સામાં લિંગ પરીક્ષણ માટે કરવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉલ્બજળ = રંગસૂત્રીય તપાસ (Genetic Test), લિંગ પરીક્ષણ માટે ના વાપરો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "આદર્શ ગર્ભનિરોધકનાં ચાર લક્ષણો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આદર્શ ગર્ભનિરોધક નીચે મુજબના હોવા જોઈએ: (૧) ઉપયોગ કરનાર માટે સરળ અને પ્રાપ્ય હોય, (૨) અસરકારક અને જેની આડઅસર નહિવત હોય, (૩) તે પ્રતિવર્તી (Reversible) હોય, (૪) તે પ્રજનન ઈચ્છા કે કામવાસનામાં અવરોધક ન હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સરળ-સસ્તું-અસરકારક' - SSA ટ્રીક યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "કુદરતી પદ્ધતિ તરીકે ‘દુગ્ધ શ્રવણ એમનોરિયા’ (Lactational Amenorrhea) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રસૂતિ બાદ જ્યારે માતા બાળકને સ્તનપાન કરાવતી હોય ત્યારે તે સમયગાળા દરમિયાન અંડપાત અને ઋતુચક્ર થતું નથી. આ પદ્ધતિ પ્રસૂતિ બાદ મહત્તમ ૬ મહિના સુધી જ અસરકારક હોય છે, કારણ કે આ ગાળામાં ગર્ભધારણની તકો નહિવત હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દૂધ (Lactation) શરૂ, તો પીરિયડ (Menses) બંધ. માત્ર 6 મહિના માટે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "નિરોધ (Condoms) ના બે ફાયદા જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) તે ગર્ભધારણને રોકવા માટેનો એક અસરકારક ભૌતિક અવરોધ છે. (૨) તે જાતીય સંક્રમિત રોગો (STIs) અને એઈડ્સ (AIDS) સામે રક્ષણ પૂરું પાડે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડબલ ફાયદો - ગર્ભ પણ રોકે અને રોગ પણ રોકે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "IUDs નું પૂરું નામ આપી તેના પ્રકારો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> IUDs એટલે Intra Uterine Devices (અંતઃગર્ભાશયી સાધનો). તેના પ્રકાર: (૧) બિન-ઔષધીય IUDs (લિપ્સ લૂપ), (૨) કોપર મુક્ત કરતા IUDs (CuT, Cu7, Multiload 375), (૩) અંતઃસ્ત્રાવ મુક્ત કરતા IUDs (Progestasert, LNG-20).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બિન-કોપર-હોર્મોન (BCH) - આ ત્રણ મુખ્ય ટાઈપ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "કોપર મુક્ત કરતા IUDs (જેમ કે CuT) કેવી રીતે ગર્ભધારણ અટકાવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મુક્ત થતા કોપર આયનો શુક્રકોષોની ગતિશીલતા (Motility) અને તેમની ફલનક્ષમતાને નબળી પાડે છે. આ ઉપરાંત, ગર્ભાશયમાં શુક્રકોષોના ભક્ષણ (Phagocytosis) માં વધારો કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Cu (કોપર) = Cut (કાપવું) શુક્રકોષની સ્પીડને કાપે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "‘સહેલી’ (Saheli) ટેબ્લેટ વિશે ટૂંક નોંધ લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સહેલી એ મુખ દ્વારા લેવામાં આવતી ગર્ભનિરોધક ગોળી છે, જે લખનૌની CDRI સંસ્થા દ્વારા વિકસાવાઈ છે. તે બિન-સ્ટીરોઈડલ બનાવટ છે અને અઠવાડિયામાં એક વાર લેવામાં આવે છે. તેની આડઅસર ખૂબ ઓછી છે અને સફળતાનો દર ઊંચો છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લખનૌની સહેલી - અઠવાડિયે એક વાર મેલી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "પુરુષ નસબંધી (Vasectomy) માં કઈ ક્રિયા કરવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પુરુષ નસબંધીમાં શુક્રવાહિની (Vas deferens) ના નાના ભાગને કાપીને અથવા બાંધી દેવામાં આવે છે. આ ક્રિયા વૃષણકોથળી પર એક નાનો કાપો મૂકીને કરવામાં આવે છે, જેથી શુક્રકોષોના વહનનો માર્ગ અવરોધાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Vaso = Vas deferens (શુક્રવાહિની) ને Block કરવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "સ્ત્રી નસબંધી (Tubectomy) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્ત્રી નસબંધીમાં અંડવાહિની (Fallopian tube) ના એક નાના ભાગને દૂર કરવામાં આવે છે અથવા તેને બાંધી દેવામાં આવે છે. આ પ્રક્રિયા ઉદરમાં કાપો મૂકીને અથવા યોનિમાર્ગ દ્વારા કરવામાં આવે છે, જે અંડકોષના વહનને અટકાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Tube = Fallopian Tube (અંડવાહિની) ને કાપવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "MTP નું પૂરું નામ લખી તેની સુરક્ષા અંગેની મર્યાદા જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> MTP એટલે Medical Termination of Pregnancy (ગર્ભપાત). ગર્ભાવસ્થાના પ્રથમ ૧૨ અઠવાડિયા (પ્રથમ ટ્રાયમેસ્ટર) દરમિયાન કરવામાં આવતી MTP સુરક્ષિત માનવામાં આવે છે. બીજા ટ્રાયમેસ્ટરમાં તે જોખમી બને છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: MTP = 12 અઠવાડિયા સુધી Safe (પહેલા 3 મહિના).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "કોઈપણ ચાર જાતીય સંક્રમિત રોગો (STIs) ના નામ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (૧) ગોનોરિયા, (૨) સિફિલિસ, (૩) હર્પિસ (જનનાંગીય હર્પિસ), (૪) એઈડ્સ (AIDS). અન્યમાં હિપેટાઇટિસ-બી અને ક્લેમીડિયાસિસનો પણ સમાવેશ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: GSH-AIDS (ગોનોરિયા, સિફિલિસ, હર્પિસ, એઈડ્સ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "કયા જાતીય રોગો સંપૂર્ણપણે મટાડી શકાતા નથી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મોટાભાગના STIs જો શરૂઆતના તબક્કે નિદાન થાય તો મટાડી શકાય છે, પરંતુ ‘હિપેટાઇટિસ-બી’, ‘જનનાંગીય હર્પિસ’ અને ‘HIV (એઈડ્સ)’ એ એવા રોગો છે જેનો સંપૂર્ણ ઈલાજ હજી શક્ય નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: H-H-H (Hepatitis-B, Herpes, HIV) = No Cure.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વંધ્યત્વ (Infertility) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અસુરક્ષિત જાતીય સહવાસ છતાં પણ જો દંપતી સંતાન પ્રાપ્ત કરવા માટે અસમર્થ હોય, તો તે સ્થિતિને વંધ્યત્વ કહેવામાં આવે છે. તેના માટે શારીરિક, જનીનિક, રોગો અથવા મનોવૈજ્ઞાનિક કારણો જવાબદાર હોઈ શકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 2 વર્ષ સુધી પ્રયત્ન છતાં પરિણામ 'ઝીરો' એટલે વંધ્યત્વ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "IVF (ઇન-વિટ્રો ફર્ટિલાઇઝેશન) પદ્ધતિ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શરીરની બહાર પ્રયોગશાળામાં શરીર જેવી જ સ્થિતિમાં ફલન કરવાની પ્રક્રિયાને IVF કહે છે. આમાં પત્નીના અંડકોષ અને પતિના શુક્રકોષો વચ્ચે ફલન કરાવી ફલિતાંડ (Zygote) તૈયાર કરવામાં આવે છે, જેને પછી ગર્ભાશયમાં સ્થાનાંતરિત કરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: IVF = Test Tube Baby (લેબમાં ફલન).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "ZIFT પદ્ધતિ વિશે માહિતી આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ZIFT એટલે Zygote Intra Fallopian Transfer. IVF દ્વારા તૈયાર કરાયેલા ૮ કોષો સુધીના ગર્ભ (Zygote) ને સ્ત્રીની અંડવાહિનીમાં (Fallopian Tube) સ્થાનાંતરિત કરવાની પદ્ધતિને ZIFT કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Z = Zygote (ફલિતાંડ), T = Tube (અંડવાહિની).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "GIFT પદ્ધતિનો ઉપયોગ ક્યારે કરવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> GIFT (Gamete Intra Fallopian Transfer) નો ઉપયોગ એવી સ્ત્રીઓ માટે કરવામાં આવે છે જે અંડકોષ ઉત્પન્ન કરી શકતી નથી, પરંતુ તે ફલન અને ગર્ભના વિકાસ માટે યોગ્ય પર્યાવરણ પૂરું પાડી શકે છે. આમાં દાતાના અંડકોષને સ્ત્રીની અંડવાહિનીમાં સ્થળાંતરિત કરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: G = Gamete (જન્યુ/અંડકોષ) ની ગિફ્ટ આપવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "ICSI (Intra Cytoplasmic Sperm Injection) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ પ્રયોગશાળામાં ભ્રૂણ બનાવવાની એક વિશિષ્ટ પદ્ધતિ છે, જેમાં શુક્રકોષને સીધેસીધો જ અંડકોષના કોષરસમાં ઈન્જેક્શન દ્વારા દાખલ કરવામાં આવે છે. આ પદ્ધતિ ખૂબ જ ચોકસાઈ માંગી લે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ICSI = Direct Injection of Sperm into Egg.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "કૃત્રિમ વીર્યસેચન (AI - Artificial Insemination) ક્યારે કરવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે પુરુષ સાથી સ્ત્રીમાં વીર્ય ત્યાગ કરવા સક્ષમ ન હોય અથવા વીર્યમાં શુક્રકોષોની સંખ્યા ખૂબ જ ઓછી (Oligospermia) હોય ત્યારે AI પદ્ધતિ વપરાય છે. આમાં પતિ કે તંદુરસ્ત દાતાના વીર્યને કૃત્રિમ રીતે સ્ત્રીના યોનિમાર્ગ કે ગર્ભાશયમાં દાખલ કરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લો-કાઉન્ટ (Low count) હોય ત્યારે AI વાપરવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "ભારત સરકાર દ્વારા ગર્ભપાત (MTP) નો કાયદો શા માટે કડક બનાવવામાં આવ્યો છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભારત સરકારે ૧૯૭૧માં MTP ને કાયદેસરતા આપી હતી. આ કાયદાને ૨૦૧૭માં વધુ કડક બનાવ્યો જેથી ગેરકાયદેસર રીતે થતી માદા ભ્રૂણ હત્યા (Female Foeticide) ને રોકી શકાય અને લિંગ ભેદભાવ નાબૂદ કરી સ્ત્રી-પુરુષના રેશિયોમાં સંતુલન લાવી શકાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 1971 નો Law + 2017 નું Amendment = દીકરી બચાવો!</p></div>"
+    }
+  ]
 }

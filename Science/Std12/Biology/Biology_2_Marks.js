@@ -854,4 +854,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) <strong>રાઈઝોબિયમ:</strong> તે શિંબીકુળની વનસ્પતિના મૂળમાં મૂળગંડિકા બનાવી 'સહજીવી' તરીકે નાઇટ્રોજન સ્થાપન કરે છે. <br>(2) <strong>મુક્તજીવી બૅક્ટેરિયા:</strong> એઝોસ્પિરિલમ અને એઝેટોબેક્ટર જમીનમાં 'મુક્ત' રીતે રહી નાઇટ્રોજનનું સ્થાપન કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાઈઝોબિયમ = સાથે (સહજીવી), એઝો = એકલા (મુક્તજીવી).</p></div>"
     }
   ]
+},
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "બાયોટેકનોલોજી : સિદ્ધાંતો અને પ્રક્રિયાઓ",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "યુરોપિયન ફેડરેશન ઓફ બાયોટેકનોલોજી (EFB) દ્વારા આપવામાં આવેલી બાયોટેકનોલોજીની વ્યાખ્યા આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> EFB મુજબ: 'નવીન નીપજો અને સેવાઓ પ્રાપ્ત કરવા માટે પ્રાકૃતિક વિજ્ઞાન અને સજીવો, કોષો, તેના અંગો તથા આણ્વિય અનુરૂપોનું સંયોજન એટલે બાયોટેકનોલોજી'. તે પરંપરાગત અને આધુનિક આણ્વિય બાયોટેકનોલોજી બંનેનો સમાવેશ કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: EFB = પ્રાકૃતિક વિજ્ઞાન + સજીવ/કોષો = નવી નીપજ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "આધુનિક બાયોટેકનોલોજીના પાયાની બે મુખ્ય તકનીકો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૧. જીનેટિક એન્જિનિયરિંગ: જનીન દ્રવ્ય (DNA/RNA) માં ફેરફાર કરી તેને યજમાન સજીવમાં દાખલ કરવું. ૨. જૈવ પ્રક્રિયા એન્જિનિયરિંગ: માત્ર ઈચ્છિત સૂક્ષ્મજીવોની વૃદ્ધિ માટે જંતુરહિત જાળવણી કરવી જેથી એન્ટિબાયોટિક્સ કે રસીનું મોટા પાયે ઉત્પાદન થઈ શકે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'જનીન ફેરફાર' + 'જંતુમુક્ત વાતાવરણ' = આધુનિક બાયોટેક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "રિસ્ટ્રિક્શન એન્ડોન્યુક્લિયેઝ અને એક્ઝોન્યુક્લિયેઝ વચ્ચેનો તફાવત લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એક્ઝોન્યુક્લિયેઝ DNA ના છેડા પરથી ન્યુક્લિયોટાઈડને દૂર કરે છે, જ્યારે એન્ડોન્યુક્લિયેઝ DNA ની અંદર ચોક્કસ સ્થાનેથી કાપ મૂકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Exo = Exit (છેડેથી), Endo = Inside (અંદરથી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "DNA પેલિન્ડ્રોમિક શૃંખલા એટલે શું? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> DNA માં બેવડા કુંતલની એવી શૃંખલા કે જેને બંને છેડેથી (5' -> 3' અને 3' -> 5') વાંચતા ન્યુક્લિયોટાઈડનો ક્રમ સમાન રહે છે. ઉદા: 5'-GAATTC-3' અને 3'-CTTAAG-5'.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'MALAYALAM' શબ્દની જેમ બંને બાજુથી સરખું વંચાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ઈકો-આર-વન (EcoRI) ના નામકરણની સમજૂતી આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'E' પ્રજાતિ (Escherichia), 'co' જાતિ (coli), 'R' જાત (Strain RY13) અને 'I' (રોમન અંક) એ બેક્ટેરિયામાંથી તે ઉત્સેચક કયા ક્રમમાં અલગ કરાયો છે તે દર્શાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રથમ અક્ષર પ્રજાતિ + બે અક્ષર જાતિ + જાત + ક્રમ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "DNA લિગેઝ (DNA Ligase) નું કાર્ય જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> DNA લિગેઝ એ 'આણ્વિય ગુંદર' તરીકે ઓળખાય છે. તે કાપેલા DNA ના ટુકડાઓને એકબીજા સાથે જોડવાનું કાર્ય કરે છે, જેનાથી પુનઃસંયોજિત DNA (rDNA) બને છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રિસ્ટ્રિક્શન એન્ઝાઇમ = કાતર ✂️, લિગેઝ = ગુંદર 🧴.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "જેલ ઈલેક્ટ્રોફોરેસિસમાં DNA કઈ તરફ ગતિ કરે છે? કેમ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> DNA ટુકડાઓ ઋણ વીજભારિત હોવાથી તેઓ વિદ્યુતક્ષેત્રમાં ધન વીજભારિત છેડા એટલે કે એનોડ તરફ ગતિ કરે છે. ટુકડાઓ તેમના કદ મુજબ એગેરોઝ જેલમાં અલગ પડે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: DNA (-) -> Anode (+). નાના ટુકડા સૌથી આગળ દોડશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "સ્વયંજનનની ઉત્પત્તિ (ori) નું મહત્વ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'ori' એવો ક્રમ છે જ્યાંથી સ્વયંજનનની શરૂઆત થાય છે. કોઈપણ DNA નો ટુકડો જ્યારે આ ક્રમ સાથે જોડાય ત્યારે જ તે યજમાન કોષમાં સ્વયંજનન પામી શકે છે. તે નકલોની સંખ્યાનું પણ નિયંત્રણ કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ori = Origin (શરૂઆત) + Xerox મશીનનું બટન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "પસંદગીમાન સૂચકો (Selectable markers) એટલે શું? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે એવા જનીનો છે જે પરિવર્તકો (transformants) ને ઓળખવામાં અને બિન-પરિવર્તકોને દૂર કરવામાં મદદ કરે છે. ઉદા: એમ્પીસીલીન કે ટેટ્રાસાયક્લીન પ્રતિરોધક જનીનો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Marker = કોણે જનીન લીધું અને કોણે નહીં તે ચેક કરનાર ફિલ્ટર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "DNA ને અલગીકૃત કરવા માટે કયા ઉત્સેચકો વપરાય છે? (બેક્ટેરિયા, વનસ્પતિ અને ફૂગ માટે)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૧. બેક્ટેરિયા માટે: લાયસોઝાઈમ, ૨. વનસ્પતિ કોષ માટે: સેલ્યુલેઝ, ૩. ફૂગ માટે: કાયટીનેઝ. આ ઉત્સેચકો કોષદીવાલ તોડવા માટે વપરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Cell wall -> 'ase' લગાવો (Cellulose -> Cellulase).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "PCR (પોલિમરેઝ ચેઈન રિએક્શન) ના ત્રણ તબક્કા જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૧. વિસર્ગીકરણ (Denaturation): ઊંચા તાપમાને DNA શૃંખલા અલગ કરવી. ૨. તાપમાનુષીત (Annealing): પ્રાઈમરનું જોડાણ. ૩. વિસ્તૃતિકરણ (Extension): DNA પોલિમરેઝ દ્વારા નવી શૃંખલાનું સંશ્લેષણ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: D-A-E (Denaturation, Annealing, Extension).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "Taq પોલિમરેઝનું મહત્વ અને સ્ત્રોત જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્ત્રોત: થર્મસ એક્વેટિકસ (Thermus aquaticus) બેક્ટેરિયા. મહત્વ: તે અતિ ઊંચા તાપમાને પણ સક્રિય રહે છે, જે PCR પ્રક્રિયામાં DNA ના વિસ્તૃતિકરણ માટે અનિવાર્ય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Taq = Thermo-stable (ગરમીમાં પણ ટકી રહે તેવો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "બાયોરિએક્ટર એટલે શું? તેનું કાર્ય જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બાયોરિએક્ટર એ એક મોટું પાત્ર (૧૦૦-૧૦૦૦ લિટર) છે જેમાં કાચા માલનું જૈવિક રીતે ઈચ્છિત નીપજોમાં રૂપાંતર કરવામાં આવે છે. તે વૃદ્ધિ માટે અનુકૂળ તાપમાન, pH અને ઓક્સિજન પૂરો પાડે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાયોરિએક્ટર = સૂક્ષ્મજીવો માટેનું 'લક્ઝરી હોટલ' જ્યાં બધી સુવિધા મળે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "અનુપ્રવાહિત પ્રક્રિયા (Downstream processing) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નીપજ તૈયાર થયા પછી તેને બજારમાં મોકલતા પહેલા કરવામાં આવતી 'અલગીકરણ' અને 'શુદ્ધિકરણ' ની પ્રક્રિયાને અનુપ્રવાહિત પ્રક્રિયા કહે છે. તેમાં પ્રિઝર્વેટિવ્સ ઉમેરવાનો પણ સમાવેશ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Downstream = સેપરેશન + પ્યુરિફિકેશન + પેકિંગ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "DNA ને અવક્ષેપિત કરવા માટે કયું કેમિકલ વપરાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શુદ્ધ કરેલા DNA ના દ્રાવણમાં 'ઠંડુ ઈથેનોલ' (Chilled Ethanol) ઉમેરવાથી DNA ના તાંતણાઓ અવક્ષેપિત થાય છે, જેને સ્પૂલિંગ દ્વારા અલગ કરી શકાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઠંડુ ઈથેનોલ = DNA ને બહાર ખેંચવાનું સાધન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "નિવેશ નિષ્ક્રિયતા (Insertional Inactivation) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે વિદેશી DNA ને કોઈ ઉત્સેચક (જેમ કે બીટા-ગેલેક્ટોસાઇડેઝ) ના કોડિંગ ક્રમમાં દાખલ કરવામાં આવે, ત્યારે તે ઉત્સેચકનું જનીન નિષ્ક્રિય થઈ જાય છે. આને નિવેશ નિષ્ક્રિયતા કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વચ્ચે કઈંક મૂકો તો અસલ કામ બંધ થઈ જાય = Insertional Inactivation.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "યજમાન કોષને સક્ષમ (Competent) બનાવવા માટે કયા દ્વિ-વીજભારિત આયનનો ઉપયોગ થાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કેલ્શિયમ (Ca2+) જેવા દ્વિ-વીજભારિત આયનનો ઉપયોગ થાય છે. તે બેક્ટેરિયાની કોષદીવાલના છિદ્રો દ્વારા DNA ના પ્રવેશની કાર્યક્ષમતા વધારે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Ca++ = DNA માટે દરવાજો ખોલનાર ચાવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "જીન ગન (Gene Gun) પદ્ધતિ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ પદ્ધતિમાં સોનું (Gold) અથવા ટંગસ્ટનના સૂક્ષ્મ કણો પર DNA નું આવરણ ચઢાવી, તેને ઊંચા વેગથી વનસ્પતિ કોષો પર મારો કરવામાં આવે છે. તેને બાયોલિસ્ટિક્સ પણ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Gold/Tungsten ની ગોળી મારીને DNA દાખલ કરવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ચીપકુ છેડા (Sticky ends) એટલે શું? તેનું મહત્વ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રિસ્ટ્રિક્શન એન્ઝાઇમ દ્વારા DNA કાપતા મળતા એકલ શૃંખલામય ખુલ્લા છેડાને ચીપકુ છેડા કહે છે. તેઓ હાઈડ્રોજન બંધ બનાવીને DNA લિગેઝની મદદથી જોડાણ પ્રક્રિયા સરળ બનાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Sticky ends = DNA ને ફેવિકોલ વગર ચોંટાડવા માટેની વ્યવસ્થા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "ઈલ્યુશન (Elution) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જેલ ઇલેક્ટ્રોફોરેસિસમાં અલગ થયેલા DNA ના પટ્ટાઓને એગેરોઝ જેલમાંથી કાપીને તે ટુકડાને જેલના ટુકડામાંથી બહાર કાઢવાની પ્રક્રિયાને ઈલ્યુશન કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Elution = Extract (જેલમાંથી DNA ને બહાર કાઢવું).</p></div>"
+    }
+  ]
 }

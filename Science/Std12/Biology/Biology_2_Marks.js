@@ -640,4 +640,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લિંગી પ્રજનન દરમિયાન અર્ધસૂત્રીભાજનમાં જનીનોની અદલાબદલી (વ્યતિકરણ) થાય છે, જેનાથી સંતતિમાં પિતૃઓ કરતા નવા લક્ષણો જોવા મળે છે. આ ભિન્નતાઓ વસ્તીમાં ઉદ્રવિકાસ માટે કાચો માલ પૂરો પાડે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Recombination = Mixing = New Variations</p></div>"
     }
   ]
+},
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "માનવ સ્વાસ્થ્ય અને રોગો",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "સ્વાસ્થ્યની વ્યાખ્યા આપો અને તેને પ્રભાવિત કરતા પરિબળો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> WHO મુજબ સ્વાસ્થ્ય એટલે માત્ર રોગની અનુપસ્થિતિ નહીં, પરંતુ શારીરિક, માનસિક અને સામાજિક રીતે સંપૂર્ણ ક્ષેમકુશળતા. તેને પ્રભાવિત કરતા પરિબળો: (1) જિનેટિક ખામીઓ (2) ચેપ (Infections) (3) જીવનશૈલી (ખોરાક, પાણી, આરામ, વ્યાયામ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શારીરિક-માનસિક-સામાજિક (SMS) ત્રણેય ફીટ એટલે જ 'સ્વાસ્થ્ય'!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "ટાઇફોઇડ રોગ માટે જવાબદાર રોગકારક, તેના લક્ષણો અને પરીક્ષણ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોગકારક: સાલ્મોનેલા ટાઈફી (બેક્ટેરિયા). લક્ષણો: સતત વધુ તાવ (39° થી 40°C), નબળાઈ, પેટમાં દુખાવો, કબજિયાત. નિદાન: 'વિડાલ ટેસ્ટ' (Widal Test) દ્વારા કરવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ટાઇફોઇડમાં વિડાલ ટેસ્ટ' - આ વર્ષે બોર્ડમાં પાક્કો પુછાશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "ન્યુમોનિયા રોગ કેવી રીતે ફેલાય છે અને તેના મુખ્ય લક્ષણો કયા છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફેલાવો: દર્દી દ્વારા છોડાયેલા બિંદુકો (droplets) કે એરોસોલ્સ દ્વારા. લક્ષણો: ફેફસાના વાયુકોષ્ઠોમાં પ્રવાહી ભરાવાથી શ્વસનમાં તકલીફ, તાવ, ઠંડી, કફ અને માથાનો દુખાવો. ગંભીર સ્થિતિમાં હોઠ અને નખ વાદળી (Bluish) થઈ જાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ન્યુમોનિયા = વાયુકોષ્ઠોમાં પાણી (પ્રવાહી)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "સામાન્ય શરદી (Common Cold) અને ન્યુમોનિયા વચ્ચેનો મુખ્ય તફાવત જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સામાન્ય શરદીમાં માત્ર નાસિકા માર્ગ અને શ્વસન માર્ગ પ્રભાવિત થાય છે, પરંતુ ફેફસાં (lungs) ને ચેપ લાગતો નથી. જ્યારે ન્યુમોનિયામાં સીધો ચેપ ફેફસાના વાયુકોષ્ઠોને લાગે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શરદી = માત્ર નાક | ન્યુમોનિયા = ફેફસાં (Lungs)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "અમીબિઆસિસ (મરડો) રોગના લક્ષણો અને તેના ફેલાવા માટે જવાબદાર વાહક જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોગકારક: એન્ટામીબા હિસ્ટોલાઇટિકા. લક્ષણો: કબજિયાત, પેટમાં દુખાવો, ખેંચાણ, મળમાં અતિશય શ્લેષ્મ અને લોહીના ગઠ્ઠા. વાહક: ઘરમાખી (Housefly) યાંત્રિક વાહક તરીકે ખોરાક અને પાણીને દૂષિત કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અમીબા-મરડો-માખી: યાદ રાખવા માટે 'અ-મ-મ'!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "હાથીપગો (Filariasis) કયા કૃમિ દ્વારા થાય છે? તેના લક્ષણો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોગકારક: વુકેરેરિયા (W. bancrofti અને W. malayi). લક્ષણો: પશ્ચિમ ઉપાંગોની લસિકાવાહિનીઓમાં ધીમે ધીમે સોજો આવે છે, જેથી તે હાથીના પગ જેવો દેખાય છે. જનનાંગો પણ અસરગ્રસ્ત થઈ શકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વુકેરેરિયા = સોજો (Lymphedema).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "દાદર (Ringworm) થવા માટે કઈ ફૂગ જવાબદાર છે? તેના અનુકૂળ સંજોગો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફૂગના પ્રકાર: માઈક્રોસ્પોરમ, ટ્રાઈકોફાઈટોન અને એપિડર્મોફાઈટોન. અનુકૂળ સંજોગો: ગરમી અને ભેજ (Heat and Moisture) ફૂગને વધવા માટે મદદ કરે છે, ખાસ કરીને ગળીવાળી ત્વચા (કાંખ, આંગળીઓ વચ્ચે) માં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભેજ + ગરમી = ફૂગની મોજ (દાદર)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "સહજ પ્રતિકારકતા (Innate Immunity) એટલે શું? તેના ચાર અંતરાયોના નામ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે પ્રતિકારકતા જન્મજાત હોય તેને સહજ પ્રતિકારકતા કહે છે. ચાર અંતરાયો: (1) શારીરિક (Skin) (2) દેહધાર્મિક (Acid in Stomach) (3) કોષીય (WBCs) (4) કોષરસીય (Interferons).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શારીરિક-દેહ-કોષ-કોષરસ (શા-દે-કો-કો)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "ઉપાર્જિત પ્રતિકારકતા (Acquired Immunity) ની મુખ્ય બે લાક્ષણિકતાઓ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) સ્મૃતિ (Memory): શરીર જ્યારે પ્રથમવાર રોગકારકના સંપર્કમાં આવે ત્યારે સ્મૃતિ બનાવે છે. (2) વિશિષ્ટતા: તે વિશિષ્ટ રોગકારક પ્રત્યે વિશિષ્ટ પ્રતિચાર આપે છે. તે સ્વજાત અને પરજાત વચ્ચેનો ભેદ પારખી શકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉપાર્જિત એટલે 'યાદદાસ્ત' (Memory) વાળી ઈમ્યુનિટી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "એન્ટિબોડી અણુની નામનિર્દેશિત આકૃતિમાં જોવા મળતી શૃંખલાઓ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એન્ટિબોડી અણુ ચાર પોલીપેપ્ટાઈડ શૃંખલાઓનો બનેલો છે. બે નાની શૃંખલાઓને 'હળવી શૃંખલા' (Light chains) અને બે મોટી શૃંખલાઓને 'ભારે શૃંખલા' (Heavy chains) કહે છે. તેને H2L2 તરીકે દર્શાવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: H2L2 - 2 Heavy, 2 Light. 'Y' આકારનો યોદ્ધો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "સક્રિય (Active) અને નિષ્ક્રિય (Passive) પ્રતિકારકતા વચ્ચેનો તફાવત આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સક્રિય: યજમાનના શરીરમાં એન્ટિજેન સામે એન્ટિબોડી ઉત્પન્ન થાય છે (ધીમી પ્રક્રિયા). નિષ્ક્રિય: તૈયાર એન્ટિબોડી સીધા જ શરીરમાં દાખલ કરવામાં આવે છે (ઝડપી પ્રક્રિયા), દા.ત., કોલોસ્ટ્રમ (IgA).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સક્રિય = પોતે મહેનત કરવી | નિષ્ક્રિય = તૈયાર ભાણું મેળવવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "એલર્જી એટલે શું? તેના માટે જવાબદાર રસાયણો અને એન્ટિબોડી જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પર્યાવરણમાં રહેલા કેટલાક એન્ટિજેન્સ પ્રત્યે પ્રતિકારક તંત્રના વધુ પડતા પ્રતિચારને એલર્જી કહે છે. એન્ટિબોડી: IgE પ્રકારના. રસાયણો: માસ્ટ કોષોમાંથી મુક્ત થતા હિસ્ટેમાઈન અને સેરોટોનિન.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એલર્જી = IgE (E for Eeee.. ચીંક!).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "સ્વ-પ્રતિકારકતા (Auto-immunity) એટલે શું? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે શરીરનું પ્રતિકારક તંત્ર પોતાની જ કોષોને પારખી શકતું નથી અને પોતાના જ કોષો પર હુમલો કરે છે, તેને સ્વ-પ્રતિકારકતા કહે છે. ઉદાહરણ: સંધિવા (Rheumatoid Arthritis).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘરનો જ ભેદી લંકા ઢાહે - પોતાના કોષો પર જ હુમલો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "પ્રાથમિક અને દ્વિતીયક લસિકા અંગોના બે-બે ઉદાહરણો આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રાથમિક લસિકા અંગો: અસ્થિમજ્જા (Bone marrow) અને થાઈમસ. દ્વિતીયક લસિકા અંગો: બરોળ (Spleen), લસિકા ગાંઠો, કાકડા, પેયર્સની પેચીસ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રાથમિક = જ્યાં ટ્રેનિંગ મળે | દ્વિતીયક = જ્યાં લડાઈ થાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "AIDS નું પૂર્ણ નામ અને તેના નિદાન માટેની કસોટી જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> AIDS: Acquired Immuno Deficiency Syndrome. તે HIV (Human Immunodeficiency Virus) દ્વારા થાય છે. નિદાન: ELISA (Enzyme Linked Immuno-Sorbent Assay) ટેસ્ટ દ્વારા થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: HIV માટે ELISA યાદ રાખવી - બોર્ડની ફેવરિટ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "કેન્સરના કોષો અને સામાન્ય કોષો વચ્ચેનો મુખ્ય તફાવત 'સંપર્ક નિષેધ' ના સંદર્ભમાં સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સામાન્ય કોષો 'સંપર્ક નિષેધ' (Contact Inhibition) નો ગુણ ધરાવે છે, જે તેમને અનિયંત્રિત વૃદ્ધિ કરતા અટકાવે છે. કેન્સરના કોષો આ ગુણ ગુમાવે છે, પરિણામે તેઓ સતત વિભાજન પામી કોષોના સમૂહ એટલે કે ગાંઠ (Tumor) બનાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કેન્સર = No Control, No Contact Inhibition!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "મેટાસ્ટેસિસ (Metastasis) એટલે શું? તે કઈ ગાંઠની લાક્ષણિકતા છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે જીવલેણ ગાંઠ (Malignant Tumor) ના કોષો રુધિર દ્વારા અન્ય અંગોમાં ફેલાય છે અને ત્યાં નવી ગાંઠ બનાવવાની શરૂઆત કરે છે, તેને મેટાસ્ટેસિસ કહે છે. તે જીવલેણ ગાંઠની સૌથી ડરામણી લાક્ષણિકતા છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મેટાસ્ટેસિસ = કેન્સરનું એક અંગમાંથી બીજા અંગમાં સ્થળાંતર!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "ઓપિઓઇડ્સ (Opioids) ડ્રગ્સ વિશે ટૂંકમાં જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઓપિઓઇડ્સ મધ્યસ્થ ચેતાતંત્ર અને જઠરાંત્રિય માર્ગમાં રહેલા વિશિષ્ટ ગ્રાહકો સાથે જોડાય છે. દા.ત. મોર્ફિન જે ખસખસ (Papaver somniferum) ના ક્ષીરમાંથી મેળવાય છે. હેરોઈન એ ડાયએસીટાઈલ મોર્ફિન છે, જે શરીરના કાર્યોને ધીમા પાડે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોર્ફિન = પીડાનાશક (Painkiller) - સર્જરીમાં વપરાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "કેનાબિનોઇડ્સ (Cannabinoids) ની શરીર પર અસરો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કેનાબિનોઇડ્સ કુદરતી રીતે કેનાબિસ સટાઈવા (ભાંગ) ના પુષ્પવિન્યાસમાંથી મેળવાય છે. આ ડ્રગ્સ મુખ્યત્વે શરીરના હૃદય પરિવહન તંત્ર (Cardiovascular system) પર અસર કરે છે. તેને અંતઃશ્વસન કે મુખ દ્વારા લેવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કેનાબિનોઇડ્સ = હૃદય (Heart) ની સિસ્ટમ પર એટેક!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "તરુણાવસ્થામાં નશાકારક પદાર્થોના સેવનના કારણો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) જિજ્ઞાસા (Curiosity) (2) સાહસ અને ઉત્તેજનાની ઈચ્છા (3) પ્રયોગ કરવાની વૃત્તિ (4) શૈક્ષણિક ક્ષેત્રે નિષ્ફળતાનું દબાણ (5) મિત્રોનું પ્રોત્સાહન (Peer pressure).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જિજ્ઞાસા + મિત્રોનું દબાણ = નશાનું કારણ!</p></div>"
+    }
+  ]
 }

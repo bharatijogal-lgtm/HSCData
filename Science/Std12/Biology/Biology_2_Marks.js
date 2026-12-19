@@ -533,4 +533,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> માનવમાં લગભગ 1.4 મિલિયન સ્થાનો પર માત્ર એક જ નાઈટ્રોજન બેઝ (Single base) માં તફાવત જોવા મળે છે, તેને SNP (Snips) કહે છે. આ માહિતી રોગોના સંશોધન અને માનવ ઇતિહાસ જાણવા માટે ઉપયોગી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Single = એક, Nucleotide = બેઝ, Poly = ઘણા. એટલે કે એક બેઝમાં આવતી વિવિધતા.</p></div>"
     }
   ]
+},
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "ઉદ્વિકાસ",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "બ્રહ્માંડની ઉત્પત્તિ સમજાવતો 'બિગ બેંગ' (Big Bang) વાદ ટૂંકમાં સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિગ બેંગ વાદ મુજબ બ્રહ્માંડની ઉત્પત્તિ એક અકલ્પનીય વિશાળ ભૌતિક વિસ્ફોટ દ્વારા થઈ હતી. આ વિસ્ફોટથી બ્રહ્માંડ વિસ્તરણ પામ્યું અને તાપમાનમાં ઘટાડો થયો. ત્યારબાદ હાઇડ્રોજન અને હિલિયમ જેવા વાયુઓ બન્યા. ગુરુત્વાકર્ષણને કારણે વાયુઓ એકઠા થયા અને આકાશગંગાઓની રચના થઈ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: BB-ETC (Big Bang -> Expansion -> Temperature ↓ -> Cooling)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "એસ. એલ. મિલરે તેમના પ્રયોગમાં કયા કયા વાયુઓ અને કઈ પરિસ્થિતિનો ઉપયોગ કર્યો હતો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મિલરે 1953માં પ્રયોગશાળામાં પૃથ્વીના આદિ વાતાવરણ જેવી સ્થિતિ સર્જી હતી. તેમણે બંધ ફ્લાસ્કમાં CH4 (મિથેન), NH3 (એમોનિયા), H2 (હાઇડ્રોજન) અને પાણીની વરાળ (H2O) લીધા હતા. તેમણે 800°C તાપમાને ઇલેક્ટ્રિક ડિસ્ચાર્જ (વીજળીના તણખા) દ્વારા ઉર્જા પૂરી પાડી હતી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: M-A-H-W (Methane, Ammonia, Hydrogen, Water vapour)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "સમમૂલક અંગો એટલે શું? ઉદાહરણ આપી સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે અંગોની પાયાની રચના અને ઉત્પત્તિ સમાન હોય પરંતુ તેમના કાર્યો જુદા જુદા હોય તેને સમમૂલક અંગો કહે છે. દા.ત., માનવનો હાથ, વ્હેલના મીનપક્ષ અને ચામચીડિયાની પાંખ. આ બધામાં અસ્થિઓની ગોઠવણી સમાન છે પણ કાર્ય અલગ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સમ'રચના = 'સમ'મૂલક (Structure Same, Work Different)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "કાર્યસદ્રશ અંગો એટલે શું? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે અંગોના કાર્યો સમાન હોય પરંતુ તેમની પાયાની રચના અને ઉત્પત્તિ જુદી જુદી હોય તેને કાર્યસદ્રશ અંગો કહે છે. દા.ત., પતંગિયાની પાંખ અને પક્ષીની પાંખ. બંને ઉડવાનું કાર્ય કરે છે પણ તેમની અંતઃસ્થ રચના અલગ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કાર્ય' સમાન = 'કાર્ય'સદ્રશ (Work Same, Structure Different)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "અપસારી ઉદ્રવિકાસ (Divergent Evolution) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એક જ પૂર્વજમાંથી ઉતરી આવેલા સજીવો જ્યારે ભિન્ન ભિન્ન પર્યાવરણીય જરૂરિયાતોને કારણે જુદી જુદી દિશામાં અનુકૂલિત થાય, ત્યારે તેને અપસારી ઉદ્રવિકાસ કહે છે. સમમૂલક અંગો અપસારી ઉદ્રવિકાસનું પરિણામ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અપસારી = એક માંથી અનેક (Divergent = One origin, Multiple paths)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "અભિસારી ઉદ્રવિકાસ (Convergent Evolution) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે જુદા જુદા પૂર્વજો ધરાવતા સજીવો સમાન પર્યાવરણમાં રહેવાને કારણે સમાન પ્રકારના અનુકૂલનો કે અંગો વિકસાવે, ત્યારે તેને અભિસારી ઉદ્રવિકાસ કહે છે. કાર્યસદ્રશ અંગો અભિસારી ઉદ્રવિકાસ દર્શાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અભિસારી = અલગ પૂર્વજ, સમાન લક્ષ્ય (Convergent = Meeting at one point)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "ઔદ્યોગિક મેલેનિઝમ (Industrial Melanism) માં પ્રાકૃતિક પસંદગી કેવી રીતે જોવા મળે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઇંગ્લેન્ડમાં ઉદ્યોગો પહેલા સફેદ ફુદાં વધુ હતા કારણ કે વૃક્ષો પર સફેદ લાઇકેન હતી. ઉદ્યોગો પછી ધુમાડાને કારણે થડ કાળા થયા, જેથી ઘેરા રંગના ફુદાં શિકારીથી બચી ગયા અને તેમની સંખ્યા વધી. આ દર્શાવે છે કે જે પર્યાવરણને અનુકૂળ હોય તે જ જીવિત રહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Industry = Pollution = Black Moth Wins!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "અનુકૂલિત પ્રસરણ (Adaptive Radiation) ની વ્યાખ્યા આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એક જ ભૌગોલિક વિસ્તારમાં એક બિંદુથી શરૂ કરીને વિવિધ જાતિઓના ઉદ્વિકાસની પ્રક્રિયા અન્ય ભૌગોલિક વિસ્તારો (નિવાસસ્થાનો) સુધી ફેલાવાની પ્રક્રિયાને અનુકૂલિત પ્રસરણ કહે છે. દા.ત., ડાર્વિનની ફિન્ચ પક્ષીઓ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Radiation = ફેલાવું (એક કેન્દ્રથી ચારેબાજુ)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "ડાર્વિનની ફિન્ચ પક્ષીઓમાં કયા પ્રકારનો ઉદ્રવિકાસ જોવા મળ્યો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ડાર્વિને ગેલાપાગોસ ટાપુઓ પર જોયું કે મૂળભૂત રીતે બીજ ખાતી ફિન્ચ પક્ષીઓમાંથી પરિસ્થિતિ મુજબ ખોરાકની આદતો બદલાતા (જેમ કે કીટકો ખાવા, ફળ ખાવા) તેમની ચાંચના આકારમાં ફેરફાર થયો. આ અનુકૂલિત પ્રસરણનું ઉત્તમ ઉદાહરણ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Finch = Food Habit = Beak Change (ચાંચ બદલાઈ)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "હ્યુગો-દ-વરીસનો વિકૃતિવાદ ડાર્વિનના વાદથી કેવી રીતે જુદો પડે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ડાર્વિન માનતા હતા કે ઉદ્રવિકાસ નાના અને દિશાસૂચક ફેરફારો દ્વારા ક્રમશઃ થાય છે. જ્યારે હ્યુગો-દ-વરીસ મુજબ ઉદ્રવિકાસ અચાનક થતી મોટી વિકૃતિ (Saltation) ને કારણે થાય છે જે દિશાહીન હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડાર્વિન = ધીમે ધીમે, વરીસ = ફટાફટ (Saltation)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "હાર્ડી-વેઈનબર્ગ સિદ્ધાંત શું સૂચવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ સિદ્ધાંત મુજબ, કોઈ મોટી વસ્તીમાં જો ઉદ્રવિકાસીય પરિબળો ગેરહાજર હોય, તો એલીલની આવૃત્તિઓ પેઢી દર પેઢી સ્થિર રહે છે. ગાણિતિક રીતે: p² + 2pq + q² = 1, જ્યાં p અને q એલીલની આવૃત્તિ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Hardy-Weinberg = Equilibrium = No Change = 1</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "સ્થાપક અસર (Founder Effect) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે મૂળ વસ્તીમાંથી સજીવોનો એક નાનો સમૂહ છૂટો પડી નવા વિસ્તારમાં જઈ વસે, ત્યારે તેમની જનીનિક આવૃત્તિ મૂળ વસ્તી કરતા અલગ થઈ જાય છે. આ નવા સજીવો 'સ્થાપક' બને છે અને તેના કારણે આવતી ભિન્નતાને સ્થાપક અસર કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: New Area + New Group = Founder Effect</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "પ્રાકૃતિક પસંદગીના ત્રણ પ્રકારોના નામ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રાકૃતિક પસંદગીના મુખ્ય ત્રણ પ્રકારો છે: (1) સ્થાયીકરણ પસંદગી (Stabilizing Selection), (2) દિશાસૂચક પસંદગી (Directional Selection), અને (3) વિક્ષેપક પસંદગી (Disruptive Selection).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: S-D-D (Stabilizing, Directional, Disruptive)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "લેમાર્કનો 'ઉપાર્જિત લક્ષણોનો વારસો' સિદ્ધાંત શું હતો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લેમાર્ક મુજબ સજીવો જે અંગોનો વધુ ઉપયોગ કરે છે તે વધુ વિકસે છે અને જેનો ઉપયોગ નથી કરતા તે નાશ પામે છે. આ રીતે મેળવેલા લક્ષણો આગામી પેઢીમાં ઉતરે છે. દા.ત. જિરાફની લાંબી ડોક.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Use it or Lose it (વપરો અથવા ગુમાવો)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "જનીન પ્રવાહ (Gene Flow) અને જનીન વિચલન (Genetic Drift) વચ્ચેનો તફાવત આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે વસ્તીમાં સજીવોનું સ્થળાંતર વારંવાર થાય ત્યારે તેને જનીન પ્રવાહ કહે છે. પરંતુ જો અચાનક અને તકવાદી રીતે (Randomly) જનીન આવૃત્તિમાં ફેરફાર થાય, તો તેને જનીન વિચલન કહેવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Flow = Migration, Drift = Chance/Luck</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "ઓસ્ટ્રેલોપિથેકસ (Australopithecus) ની મુખ્ય લાક્ષણિકતાઓ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તેઓ આશરે 2 મિલિયન વર્ષ પહેલા પૂર્વ આફ્રિકાના ઘાસના મેદાનોમાં રહેતા હતા. તેઓ પથ્થરના હથિયારોથી શિકાર કરતા હતા પરંતુ મુખ્યત્વે ફળો ખાતા હતા. તેમની મગજની ક્ષમતા આશરે 400-600 cc હતી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Australo = Africa + Fruit eater</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "હોમો ઇરેક્ટસ (Homo erectus) વિશે માહિતી આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હોમો ઇરેક્ટસના અશ્મિઓ 1891માં જાવામાંથી મળી આવ્યા હતા (આશરે 1.5 મિલિયન વર્ષ જૂના). તેઓ ટટ્ટાર ચાલતા હતા અને તેમના મગજનું કદ મોટું (900 cc) હતું. તેઓ માંસ ખાતા હોવાની શક્યતા છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Erectus = Erect (ટટ્ટાર) + 900cc</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "નિએન્ડરથલ માનવ (Neanderthal Man) ની લાક્ષણિકતાઓ શું હતી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તેઓ 1,00,000 થી 40,000 વર્ષ પહેલા પૂર્વ અને મધ્ય એશિયામાં રહેતા હતા. તેમના મગજની ક્ષમતા 1400 cc હતી. તેઓ શરીર રક્ષણ માટે ખાલનો ઉપયોગ કરતા અને મૃતકોને જમીનમાં દાટતા હતા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Neanderthal = 1400cc + Burial (દાટવાની ક્રિયા)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "લૂઈ પાશ્વરનો પ્રયોગ શું સાબિત કરે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લૂઈ પાશ્વરે સાબિત કર્યું કે જીવન માત્ર પૂર્વે અસ્તિત્વ ધરાવતા જીવનમાંથી જ આવે છે (Biogenesis). તેમણે જંતુરહિત ફ્લાસ્કમાં દર્શાવ્યું કે હવા ન પહોંચે ત્યાં સુધી નવો જીવ ઉત્પન્ન થતો નથી, આમ તેમણે 'સ્વયંભૂ જનનવાદ' નકાર્યો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Pasteur = Life from Life only</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "ઉદ્રવિકાસ માટે જનીનિક પુનઃસંયોજન (Genetic Recombination) કેવી રીતે જવાબદાર છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લિંગી પ્રજનન દરમિયાન અર્ધસૂત્રીભાજનમાં જનીનોની અદલાબદલી (વ્યતિકરણ) થાય છે, જેનાથી સંતતિમાં પિતૃઓ કરતા નવા લક્ષણો જોવા મળે છે. આ ભિન્નતાઓ વસ્તીમાં ઉદ્રવિકાસ માટે કાચો માલ પૂરો પાડે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Recombination = Mixing = New Variations</p></div>"
+    }
+  ]
 }

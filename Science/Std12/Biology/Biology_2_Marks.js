@@ -747,4 +747,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) જિજ્ઞાસા (Curiosity) (2) સાહસ અને ઉત્તેજનાની ઈચ્છા (3) પ્રયોગ કરવાની વૃત્તિ (4) શૈક્ષણિક ક્ષેત્રે નિષ્ફળતાનું દબાણ (5) મિત્રોનું પ્રોત્સાહન (Peer pressure).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જિજ્ઞાસા + મિત્રોનું દબાણ = નશાનું કારણ!</p></div>"
     }
   ]
+},
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "માનવ કલ્યાણમાં સૂક્ષ્મજીવો",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "દૂધમાંથી દહીં બનાવવાની પ્રક્રિયા સમજાવો અને તેના ફાયદા જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લેક્ટોબેસિલસ (LAB) જેવા સૂક્ષ્મજીવો દૂધમાં વૃદ્ધિ પામી તેને દહીંમાં પરિવર્તિત કરે છે. વૃદ્ધિ દરમિયાન LAB અમ્લો (Acids) સર્જે છે જે દૂધને જમાવે છે અને દૂધના પ્રોટીનનું આંશિક પાચન કરે છે. <br><strong>ફાયદા:</strong> (1) વિટામિન B12 ની માત્રા વધારી પોષણયુક્ત ગુણવત્તામાં સુધારો કરે છે. (2) જઠરમાં નુકસાનકારક બૅક્ટેરિયાને રોકવામાં મદદ કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: LAB = L(Lactic Acid) + A(Acidifies) + B(B12 વધારો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "બ્રેડ બનાવવાની પ્રક્રિયામાં કયા સૂક્ષ્મજીવનો ફાળો છે? તે કેવી રીતે કામ કરે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બ્રેડ બનાવવા માટે 'બેકર્સ યીસ્ટ' (Saccharomyces cerevisiae) નો ઉપયોગ થાય છે. જ્યારે આ યીસ્ટને લોટમાં ઉમેરવામાં આવે છે, ત્યારે તે આથવણની ક્રિયા દ્વારા કાર્બન ડાયોક્સાઇડ (CO2) મુક્ત કરે છે. આ CO2 ના કારણે બ્રેડ ફૂલેલી અને પોચી બને છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બેકર્સ યીસ્ટ = બ્રેડ ફૂલાવે (CO2 ના ગોળા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "સ્વિસ ચીઝમાં જોવા મળતા મોટા કાણાં પડવાનું કારણ શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્વિસ ચીઝમાં જોવા મળતા મોટા કાણાં 'પ્રોપિઓની બેક્ટેરિયમ શર્માની' (Propionibacterium sharmanii) નામના બૅક્ટેરિયા દ્વારા ઉત્પન્ન થતા મોટા જથ્થામાં CO2 (કાર્બન ડાયોક્સાઇડ) ને કારણે હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શર્માજીની ચીઝમાં 'મોટા કાણાં' (CO2 વધુ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "નિસ્યંદિત (Distilled) અને અનિસ્યંદિત પીણાંના ઉદાહરણો આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) <strong>અનિસ્યંદિત પીણાં:</strong> વાઈન (Wine) અને બીયર (Beer) આથવણ બાદ સીધા જ મેળવાય છે. <br>(2) <strong>નિસ્યંદિત પીણાં:</strong> વ્હિસ્કી (Whisky), બ્રાન્ડી (Brandy) અને રમ (Rum) આથવણ કરેલા રસના નિસ્યંદન દ્વારા મેળવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: WB (Wine-Beer) = કુદરતી, WBR (Whisky-Brandy-Rum) = ગરમ (નિસ્યંદિત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "પેનિસિલિનની શોધ કોણે અને કેવી રીતે કરી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એલેક્ઝાન્ડર ફ્લેમિંગે પેનિસિલિનની શોધ કરી. તેઓ સ્ટેફાયલોકોકસ બૅક્ટેરિયા પર કામ કરતા હતા ત્યારે તેમણે જોયું કે અનધોયેલી સંવર્ધન પ્લેટ પર મોલ્ડ (Penicillium notatum) ઊગી હતી, જેની આસપાસ બૅક્ટેરિયા વૃદ્ધિ પામી શકતા ન હતા. તેના પરથી પ્રથમ એન્ટિબાયોટિક પેનિસિલિન શોધાઈ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફ્લેમિંગ + મોલ્ડ = એન્ટિબાયોટિક 'પેનિસિલિન'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વ્યાપારી ધોરણે કાર્બનિક એસિડના ઉત્પાદનમાં વપરાતા સૂક્ષ્મજીવોના નામ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) સાઇટ્રિક એસિડ: એસ્પરજીલસ નાઇઝર (ફૂગ) <br>(2) એસેટિક એસિડ: એસેટોબેક્ટર એસેટી (બૅક્ટેરિયા) <br>(3) બ્યુટિરિક એસિડ: ક્લોસ્ટ્રીડિયમ બ્યુટીલીકમ (બૅક્ટેરિયા) <br>(4) લેક્ટિક એસિડ: લેક્ટોબેસિલસ (બૅક્ટેરિયા)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નામમાં જ કામ છે: Acetobacter = Acetic, Butylicum = Butyric.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "લાઇપેઝ અને પેક્ટિનેઝ ઉત્સેચકોના ઉપયોગો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) <strong>લાઇપેઝ:</strong> ડિટર્જન્ટની બનાવટમાં વપરાય છે, જે કપડાં પરથી તૈલી ડાઘા દૂર કરવામાં મદદ કરે છે. <br>(2) <strong>પેક્ટિનેઝ અને પ્રોટીઝ:</strong> બોટલમાં બંધ ફળોના રસને શુદ્ધ અને સ્પષ્ટ બનાવવા માટે વપરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાઈપેઝ = લિપિડ (તેલ) સાફ કરે; પેક્ટિનેઝ = જ્યુસ સાફ કરે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "સ્ટ્રેપ્ટોકાઈનેઝનું મહત્વ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્ટ્રેપ્ટોકાઈનેઝ 'સ્ટ્રેપ્ટોકોકસ' બૅક્ટેરિયામાંથી મેળવવામાં આવે છે. તેનો ઉપયોગ 'ક્લોટ બસ્ટર' (Clot buster) તરીકે થાય છે, જે હૃદયરોગના હુમલા (Myocardial Infarction) વાળા દર્દીઓની રુધિરવાહિનીઓમાં જામેલ રુધિરની ગાંઠોને ઓગાળવા માટે વપરાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્ટ્રેપ્ટોકાઈનેઝ = રુધિરની ગાંઠોનો 'નાશ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સાયક્લોસ્પોરિન-એ (Cyclosporin-A) વિશે નોંધ લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે 'ટ્રાઇકોડર્મા પૉલિસ્પોરમ' (Trichoderma polysporum) નામની ફૂગમાંથી મેળવાય છે. અંગ પ્રત્યારોપણ (Organ Transplant) દરમિયાન રોગપ્રતિકારકતા ઘટાડવા માટે (Immunosuppressive agent) તેનો ઉપયોગ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાયક્લો (ટ્રાઇકો) = અંગ બદલતી વખતે કામ લાગે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "સ્ટેટિન્સ (Statins) એટલે શું? તેનું કાર્ય જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સ્ટેટિન્સ 'મોનાસ્કસ પરપ્યુરિયસ' (Monascus purpureus) યીસ્ટમાંથી મેળવાય છે. તે રુધિરમાં કોલેસ્ટ્રોલનું પ્રમાણ ઘટાડવા માટે વપરાય છે. તે કોલેસ્ટ્રોલના સંશ્લેષણ માટે જવાબદાર ઉત્સેચક સાથે સ્પર્ધા કરી તેને અવરોધે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોનાસ્કસ = કોલેસ્ટ્રોલ ઘટાડવાનું મશીન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "BOD (Biochemical Oxygen Demand) એટલે શું? તેનું મહત્વ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1 લિટર પાણીમાં રહેલા બધા જ કાર્બનિક દ્રવ્યોનું ઓક્સિડેશન કરવા માટે બૅક્ટેરિયા દ્વારા વપરાતા ઓક્સિજનના જથ્થાને BOD કહે છે. <br><strong>મહત્વ:</strong> BOD એ પાણીમાં રહેલા કાર્બનિક દ્રવ્યોનું માપન છે. જેટલો BOD વધારે, તેટલું પાણી વધુ પ્રદૂષિત.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: High BOD = High Pollution.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "સુએઝ ટ્રીટમેન્ટમાં 'ફ્લોક્સ' (Flocs) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દ્વિતીયક સારવાર (Secondary treatment) દરમિયાન એરેશન ટેન્કમાં જારક સૂક્ષ્મજીવોની વૃદ્ધિ થાય છે. બૅક્ટેરિયા ફૂગના તંતુઓ સાથે જોડાઈને જાળી જેવી રચના બનાવે છે, જેને 'ફ્લોક્સ' કહેવાય છે. તે પાણીમાં રહેલા કાર્બનિક દ્રવ્યોનો વપરાશ કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફ્લોક્સ = બૅક્ટેરિયા + ફૂગનું જાળું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "મિથેનોજેન્સ (Methanogens) એટલે શું? તેનું સ્થાન જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> અજારક રીતે સેલ્યુલોઝ પર વૃદ્ધિ પામી મોટા જથ્થામાં મિથેન વાયુ ઉત્પન્ન કરતા બૅક્ટેરિયાને મિથેનોજેન્સ (દા.ત. Methanobacterium) કહે છે. <br><strong>સ્થાન:</strong> તે સુએઝ ટ્રીટમેન્ટના અજારક સ્લજ ડાયજેસ્ટરમાં અને પશુઓના આમાશય (Rumen) માં જોવા મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મિથેનોજેન્સ = મિથેન બનાવનાર (ઢોરના પેટમાં).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "બાયોગેસના મુખ્ય ઘટકો કયા છે? ભારતમાં તેના ઉત્પાદન માટે કઈ સંસ્થાઓ કાર્યરત છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બાયોગેસ મુખ્યત્વે મિથેન (CH4), કાર્બન ડાયોક્સાઇડ (CO2) અને હાઈડ્રોજન (H2) નું મિશ્રણ છે. <br>ભારતમાં IARI (Indian Agricultural Research Institute) અને KVIC (Khadi and Village Industries Commission) ના પ્રયત્નોથી બાયોગેસ ટેકનોલોજી વિકસી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મિથેન + CO2 + H2 = બાયોગેસ (IARI-KVIC દ્વારા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "જૈવિક નિયંત્રક તરીકે લેડીબર્ડ અને ડ્રેગનફ્લાયનો ઉપયોગ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કીટકો દ્વારા થતા રોગો અને ઉપદ્રવને રોકવા માટે જૈવિક નિયંત્રણ વપરાય છે: <br> (1) <strong>લેડીબર્ડ (લાલ અને કાળા ચિહ્નોવાળું ભમરું):</strong> તે એફિડ્સ (Aphids) ના નિયંત્રણમાં વપરાય છે. <br> (2) <strong>ડ્રેગનફ્લાય:</strong> તે મચ્છરો (Mosquitoes) ના નિયંત્રણમાં ઉપયોગી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: L-A (Ladybird-Aphids) અને D-M (Dragonfly-Mosquitoes).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "Bacillus thuringiensis (Bt) નો જૈવિક નિયંત્રક તરીકે ઉપયોગ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> Bt ના શુષ્ક બીજાણુઓ પાણીમાં ભેળવીને સંવેદનશીલ વનસ્પતિઓ પર છાંટવામાં આવે છે. જ્યારે કીટકોના ડિંભ (Caterpillars) તેને ખાય છે, ત્યારે તેના પાચનમાર્ગમાં ઝેર મુક્ત થાય છે અને ડિંભ મૃત્યુ પામે છે. તે અન્ય કીટકોને નુકસાન કરતું નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Bt = 'બી'માર કરીને મારે (માત્ર કેટરપિલરને).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "બેક્યુલોવાયરસ (Baculoviruses) વિશે ટૂંકમાં માહિતી આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> તે કીટકો અને અન્ય સંધિપાદોમાં રોગ ફેલાવે છે. તે 'ન્યુક્લિયોપોલીહેડ્રો વાયરસ' (NPV) પ્રજાતિના છે. તે જાતિ વિશિષ્ટ અને સાંકડા વર્ણપટવાળા કીટનાશક પ્રયોજન માટે ઉત્તમ છે. તે વનસ્પતિ, પક્ષીઓ કે માછલીઓને નુકસાન કરતા નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: NPV = Narrow (સાંકડું), Precise (ચોક્કસ), Virus.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "માયકોરાઇઝા (Mycorrhiza) એટલે શું? તેના ફાયદા જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફૂગ અને ઉચ્ચ કક્ષાની વનસ્પતિના મૂળ વચ્ચેના સહજીવનને માયકોરાઇઝા કહે છે (દા.ત. Glomus). <br><strong>ફાયદા:</strong> (1) ફૂગ જમીનમાંથી ફોસ્ફરસનું શોષણ કરી વનસ્પતિને આપે છે. (2) મૂળના રોગપ્રેરકો સામે રક્ષણ આપે છે. (3) ક્ષાર અને શુષ્કતા સામે ટકી રહેવાની ક્ષમતા વધારે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Myco (ફૂગ) + Rhiza (મૂળ) = P (ફોસ્ફરસ) + Protection.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "ડાંગરના ખેતરોમાં જૈવિક ખાતર તરીકે શું વપરાય છે? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ડાંગરના ખેતરોમાં સાયનોબૅક્ટેરિયા (Cyanobacteria) મહત્વના જૈવિક ખાતર તરીકે સેવા આપે છે. તે વાતાવરણમાંના નાઇટ્રોજનનું સ્થાપન કરી જમીનની ફળદ્રુપતા વધારે છે. <br><strong>ઉદાહરણ:</strong> એનાબીના (Anabaena), નોસ્ટોક (Nostoc) અને ઓસિલેટોરિયા (Oscillatoria).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડાંગર (ભાત) + સાયનો (Blue-Green) = નાઇટ્રોજન ફ્રી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "રાઈઝોબિયમ (Rhizobium) અને મુક્તજીવી નાઇટ્રોજન સ્થાપકો વચ્ચેનો તફાવત જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) <strong>રાઈઝોબિયમ:</strong> તે શિંબીકુળની વનસ્પતિના મૂળમાં મૂળગંડિકા બનાવી 'સહજીવી' તરીકે નાઇટ્રોજન સ્થાપન કરે છે. <br>(2) <strong>મુક્તજીવી બૅક્ટેરિયા:</strong> એઝોસ્પિરિલમ અને એઝેટોબેક્ટર જમીનમાં 'મુક્ત' રીતે રહી નાઇટ્રોજનનું સ્થાપન કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાઈઝોબિયમ = સાથે (સહજીવી), એઝો = એકલા (મુક્તજીવી).</p></div>"
+    }
+  ]
 }

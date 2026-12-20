@@ -961,4 +961,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જેલ ઇલેક્ટ્રોફોરેસિસમાં અલગ થયેલા DNA ના પટ્ટાઓને એગેરોઝ જેલમાંથી કાપીને તે ટુકડાને જેલના ટુકડામાંથી બહાર કાઢવાની પ્રક્રિયાને ઈલ્યુશન કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Elution = Extract (જેલમાંથી DNA ને બહાર કાઢવું).</p></div>"
     }
   ]
+},
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "બાયોટેકનોલોજી અને તેના પ્રયોજનો",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "બાયોટેકનોલોજીના ત્રણ જટિલ સંશોધન ક્ષેત્રો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બાયોટેકનોલોજીના ત્રણ મુખ્ય સંશોધન ક્ષેત્રો નીચે મુજબ છે:<br>1. ઉન્નત સજીવો (ઉત્સેચક અથવા શુદ્ધ સૂક્ષ્મજીવો) ના સ્વરૂપે શ્રેષ્ઠ ઉદ્દીપક પુરા પાડવા.<br>2. ઉદ્દીપકની પ્રક્રિયા માટે ઇજનેરી વિદ્યા દ્વારા અનુકૂળ પરિસ્થિતિઓનું નિર્માણ કરવું.<br>3. અનુપ્રવાહિત પ્રક્રિયા (Downstream Processing) દ્વારા પ્રોટીન કે કાર્બનિક સંયોજનોનું શુદ્ધિકરણ કરવું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટ્રીક: 'C-O-D' (Catalyst - Optimization - Downstreaming)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "Bt કપાસમાં 'Bt' શું દર્શાવે છે? તે કઈ રીતે કાર્ય કરે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'Bt' એ બેક્ટેરિયમ 'બેસિલસ થુરીન્જીએન્સીસ' (Bacillus thuringiensis) ને દર્શાવે છે. આ બેક્ટેરિયા એવા પ્રોટીન બનાવે છે જે અમુક કીટકો (જેમ કે લિપિડોપ્ટેરન) ને મારી નાખે છે. આ પ્રોટીન નિષ્ક્રિય પ્રોટોક્સિન તરીકે હોય છે, જે કીટકના આંતરડાની આલ્કલાઇન pH ને કારણે સક્રિય બને છે અને તેના આંતરડાના અધિચ્છદીય કોષોમાં છિદ્રો પાડે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Bt = Bacillus Toxin (આલ્કલાઇન pH માં જ સક્રિય થાય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "પેસ્ટ પ્રતિકારક વનસ્પતિઓમાં RNA અંતક્ષેપ (RNAi) પ્રક્રિયા સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> RNA અંતક્ષેપ એ બધી જ સુકોષકેન્દ્રી સજીવોમાં પદ્ધતિસરની કોષીય સુરક્ષા છે. આ પદ્ધતિમાં વિશિષ્ટ mRNA સાથે પૂરક dsRNA જોડાય છે, જે mRNA ના ભાષાંતરને રોકે છે (સાઇલેન્સિંગ). તમાકુના છોડમાં 'મેલોઇડેગાઇન ઇન્કોગ્નિશિયા' કૃમિના સંક્રમણને અટકાવવા આનો ઉપયોગ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: RNAi = RNA Interference = mRNA સાઇલેન્સિંગ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "જિનેટિકલી એન્જિનિયર્ડ ઇન્સ્યુલિનના ઉત્પાદનમાં કઈ મુખ્ય સમસ્યા હતી? તેનું નિરાકરણ કોણે કર્યું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મુખ્ય સમસ્યા ઇન્સ્યુલિનની બે શૃંખલાઓ (A અને B) ને જોડીને તેને પુખ્ત સ્વરૂપમાં લાવવાની હતી. 1983 માં અમેરિકન કંપની 'એલી લીલી' (Eli Lilly) એ બે DNA અનુક્રમો તૈયાર કર્યા જે માનવ ઇન્સ્યુલિનની A અને B શૃંખલાઓને અનુરૂપ હતા. આ શૃંખલાઓને E.coli માં અલગથી બનાવી, કાઢીને ડાયસલ્ફાઇડ બંધ દ્વારા જોડી 'હ્યુમ્યુલિન' બનાવ્યું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એલી લીલી = 'A' શૃંખલા + 'B' શૃંખલા = હ્યુમ્યુલિન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "પ્રો-ઇન્સ્યુલિન અને પુખ્ત ઇન્સ્યુલિન વચ્ચેનો તફાવત જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રો-ઇન્સ્યુલિન એ ઇન્સ્યુલિનનું નિષ્ક્રિય સ્વરૂપ છે, જેમાં A-શૃંખલા, B-શૃંખલા અને વધારાની C-પેપ્ટાઇડ શૃંખલા હોય છે. જ્યારે પુખ્ત ઇન્સ્યુલિન સક્રિય હોય છે અને તેમાં માત્ર A અને B શૃંખલાઓ જ હોય છે, જે ડાયસલ્ફાઇડ બંધથી જોડાયેલી હોય છે. પુખ્ત ઇન્સ્યુલિનમાં C-પેપ્ટાઇડ હોતું નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પુખ્ત ઇન્સ્યુલિન = પ્રો-ઇન્સ્યુલિન - C પેપ્ટાઇડ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "જીન થેરાપી (જનીન સારવાર) શું છે? તેની પ્રથમ સારવાર કોને આપવામાં આવી હતી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જીન થેરાપી એ પદ્ધતિઓનો સમૂહ છે જેના દ્વારા ભ્રૂણ અથવા બાળકમાં નિદાન થયેલા જનીન દોષોનો સુધારો કરવામાં આવે છે. આમાં ખામીયુક્ત જનીનના બદલે તંદુરસ્ત જનીન દાખલ કરાય છે. 1990 માં પ્રથમ જીન થેરાપી 4 વર્ષની છોકરીને ADA (એડીનોસાઇન ડીએમીનેઝ) ની ઉણપ દૂર કરવા માટે આપવામાં આવી હતી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જનીન બદલો = ખામી દૂર કરો (ADA Deficiency).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "આણ્વિય નિદાન (Molecular Diagnosis) માટેની પદ્ધતિઓ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોગના વહેલા નિદાન માટે નીચે મુજબની આણ્વિય પદ્ધતિઓ વપરાય છે:<br>1. રિકોમ્બિનન્ટ DNA ટેકનોલોજી.<br>2. PCR (પોલિમરેઝ ચેઇન રિએક્શન) - HIV અને કેન્સર જેવા રોગોના નિદાન માટે.<br>3. ELISA (એન્ઝાઇમ લિંક્ડ ઇમ્યુનો સોર્બન્ટ એસે) - એન્ટિજન-એન્ટિબોડી આંતરક્રિયા પર આધારિત.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આણ્વિય નિદાન = PCR + ELISA.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "પારજનીનિક પ્રાણીઓ (Transgenic Animals) કોને કહેવાય? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એવા પ્રાણીઓ કે જેમના DNA માં ફેરફાર કરી બહારનું (વિદેશી) જનીન દાખલ કરવામાં આવ્યું હોય અને તે વ્યક્ત થતું હોય, તેને પારજનીનિક પ્રાણીઓ કહે છે. ઉદાહરણ: પારજનીનિક ઉંદર, સસલા, ભૂંડ, ઘેટાં, ગાય અને માછલીઓ. હાલમાં 95% થી વધુ પારજનીનિક પ્રાણીઓ ઉંદર છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પારજનીનિક = 95% ઉંદર (Mice).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "રોઝી (Rosie) ગાયની વિશેષતા શું હતી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1997 માં પ્રથમ પારજનીનિક ગાય 'રોઝી' બનાવવામાં આવી હતી. આ ગાયના દૂધમાં માનવ પ્રોટીન સભર દૂધ (2.4 ગ્રામ પ્રતિ લીટર) જોવા મળ્યું હતું. આ દૂધમાં માનવ આલ્ફા-લેક્ટાલબ્યુમિન (human alpha-lactalbumin) હોય છે, જે કુદરતી ગાયના દૂધ કરતા માનવ શિશુ માટે વધુ પોષણક્ષમ આહાર છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રોઝી = માનવ પ્રોટીન (Alpha-lactalbumin) દૂધ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "GEAC નું પૂરું નામ આપી તેના કાર્યો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> GEAC એટલે 'Genetic Engineering Appraisal Committee'.<br>કાર્યો: 1. તે જિનેટિક મોડિફિકેશન (GM) સંશોધનની માન્યતા અંગે નિર્ણય લે છે.<br>2. જાહેર સેવાઓ માટે જીનેટિકલી મોડિફાઇડ સજીવોના અમલીકરણની સુરક્ષા ચકાસે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: GEAC = બાયોલોજીકલ પોલીસ (Decision maker).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "બાયોપાયરસી (Biopiracy) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બહુરાષ્ટ્રીય કંપનીઓ અને અન્ય સંગઠનો દ્વારા જે તે દેશના જૈવિક સ્ત્રોતોનો સંબંધિત દેશ કે તેની પ્રજાની પરવાનગી વગર કે અધિકૃત રીતે વળતર ચૂકવ્યા વગર ઉપયોગ કરવામાં આવે, તેને બાયોપાયરસી કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાયોપાયરસી = જૈવિક ચોરી (Permission વગર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "ક્રાય (cry) પ્રોટીન વિશે ટૂંકમાં માહિતી આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બેસિલસ થુરીન્જીએન્સીસ દ્વારા બનાવવામાં આવતા સ્ફટિકમય ઝેરી પ્રોટીનને 'cry' પ્રોટીન કહે છે. આ પ્રોટીન જનીન 'cry' દ્વારા નિયંત્રિત થાય છે. દા.ત., cryIAc અને cryIIAb કપાસના બોલવોર્મ્સને નિયંત્રિત કરે છે, જ્યારે cryIAb મકાઈના કાણા પાડતી ઈયળ (Corn borer) ને નિયંત્રિત કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: cryIAc/IIAb = કપાસ; cryIAb = મકાઈ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "બાયોટેકનોલોજીના કૃષિમાં ઉપયોગોથી થતા ફાયદા જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1. અજૈવિક તાણ (ઠંડી, અછત, ક્ષાર) સામે વધુ સહિષ્ણુ પાક નિર્માણ.<br>2. રાસાયણિક જંતુનાશકો પરની નિર્ભરતામાં ઘટાડો.<br>3. કાપણી પછીના નુકસાનમાં ઘટાડો.<br>4. વનસ્પતિઓ દ્વારા ખનિજોના ઉપયોગની કાર્યક્ષમતામાં વધારો.<br>5. ખોરાકનું પોષણકીય મૂલ્ય વધારવું (દા.ત. વિટામિન-A સભર ચોખા).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફાયદા = વધુ ઉત્પાદન + ઓછું કેમિકલ + વધુ પોષણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "ગોલ્ડન રાઇસ (Golden Rice) શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ગોલ્ડન રાઇસ એ ચોખાની એક પારજનીનિક (Transgenic) જાત છે, જેને બાયોટેકનોલોજીની મદદથી વિકસાવવામાં આવી છે. આ ચોખા વિટામિન-A (બીટા કેરોટિન) થી ભરપૂર હોય છે, જેનો ઉપયોગ વિટામિન-A ની ઉણપ દૂર કરવા માટે કરવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગોલ્ડન રાઇસ = વિટામિન-A નો ખજાનો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "એમ્ફિસીમા (Emphysema) ની સારવારમાં કયું પારજનીનિક ઉત્પાદન વપરાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એમ્ફિસીમા રોગની સારવાર માટે 'આલ્ફા-1-એન્ટિટ્રિપ્સિન' (α-1-antitrypsin) નામના માનવ પ્રોટીનનો ઉપયોગ કરવામાં આવે છે, જે બાયોટેકનોલોજી દ્વારા મેળવવામાં આવે છે. આ જ રીતે ફિનાઈલકેટોન્યુરિયા (PKU) અને સિસ્ટિક ફાઈબ્રોસિસની સારવાર માટે પણ પ્રયત્નો ચાલુ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એમ્ફિસીમા = આલ્ફા-1-એન્ટિટ્રિપ્સિન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "રસીની સુરક્ષા (Vaccine Safety) માટે પારજનીનિક ઉંદરોનો ફાળો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મનુષ્ય પર રસીનો ઉપયોગ કરતા પહેલા તેની સુરક્ષાના પરીક્ષણ માટે પારજનીનિક ઉંદરોનો ઉપયોગ થાય છે. દાખલા તરીકે, પોલિયો રસીની સુરક્ષા માટે પારજનીનિક ઉંદરો વપરાયા હતા. જો તે સફળ થાય, તો વાનરો પર પરીક્ષણ કરી તેને મનુષ્ય માટે ઉપયોગમાં લેવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રસી ટેસ્ટિંગ = પહેલા ઉંદર, પછી વાનર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "DNA પ્રોબ (Probe) એટલે શું? તેનો ઉપયોગ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રેડિયોએક્ટિવ અણુ સાથે જોડાયેલ DNA અથવા RNA ની એક શૃંખલાને પ્રોબ કહે છે. તેનો ઉપયોગ પૂરક DNA ઓળખવા માટે થાય છે. ઓટોરેડિયોગ્રાફી દ્વારા મ્યુટેટેડ (વિકૃત) જનીનને શોધવા માટે તે વપરાય છે, કારણ કે પ્રોબ વિકૃત જનીન સાથે જોડાણ કરી શકતો નથી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રોબ = રેડિયોએક્ટિવ જાસૂસ (Detects Mutations).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "ભારતીય બાસમતી ચોખા અને અમેરિકન કંપનીનો વિવાદ શું હતો?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1997 માં એક અમેરિકન કંપનીએ ભારતની બાસમતી ચોખાની જાત પર પેટન્ટ મેળવી લીધી હતી. આ કંપનીએ ભારતીય બાસમતીને અર્ધ-વામન જાત સાથે સંકરણ કરાવી 'નવી જાત' હોવાનો દાવો કર્યો હતો. ખરેખર તે ભારતીય ખેડૂતોની સદીઓની મહેનત હતી. આ બાયોપાયરસીનું ઉદાહરણ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાસમતી પેટન્ટ = અમેરિકન કંપનીનો ખોટો દાવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "RNAi પ્રક્રિયામાં dsRNA ક્યાંથી પ્રાપ્ત થાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> RNAi માટે પૂરક dsRNA નો સ્ત્રોત નીચે મુજબ હોઈ શકે છે:<br>1. RNA જનીન સંકુલ (Genome) ધરાવતા વાયરસ દ્વારા સંક્રમણ.<br>2. ટ્રાન્સપોઝોન્સ (મોબાઇલ જિનેટિક એલિમેન્ટ્સ) કે જે RNA મધ્યસ્થી દ્વારા સ્વયંજનન કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: dsRNA સ્ત્રોત = વાયરસ અથવા ટ્રાન્સપોઝોન્સ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "એલિઝા (ELISA) કયા સિદ્ધાંત પર કાર્ય કરે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ELISA એ એન્ટિજન-એન્ટિબોડી આંતરક્રિયાના સિદ્ધાંત પર કાર્ય કરે છે. રોગકારકો દ્વારા થતા સંક્રમણની ઓળખ એન્ટિજન (પ્રોટીન, ગ્લાયકોપ્રોટીન) ની હાજરી અથવા રોગકારક વિરુદ્ધ બનેલા એન્ટિબોડીના નિદાન દ્વારા કરવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ELISA = એન્ટિજન-એન્ટિબોડીની જોડી.</p></div>"
+    }
+  ]
 }

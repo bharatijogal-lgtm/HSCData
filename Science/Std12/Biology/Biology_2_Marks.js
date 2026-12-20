@@ -1175,4 +1175,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ એક એવી આંતરક્રિયા છે જેમાં એક જાતિને નુકસાન થાય છે (-) જ્યારે બીજી જાતિને કોઈ અસર થતી નથી (0). દા.ત. પેનિસિલિયમ ફૂગ બેક્ટેરિયાની વૃદ્ધિ અટકાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એકનું નુકસાન, બીજાને જલસા પણ નહીં ને દુઃખ પણ નહીં' (Minus-Zero).</p></div>"
     }
   ]
+},
+"12": {
+  "chapterName": "પ્રકરણ 12",
+  "chapterTitle": "નિવસનતંત્ર",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "નિવસનતંત્રના ચાર મહત્વના ઘટકો જણાવો જે એક એકમ તરીકે કાર્ય કરે છે.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નિવસનતંત્રની કામગીરી સમજવા માટે નીચેના ચાર પાસાઓ મહત્વના છે: (1) ઉત્પાદકતા (Productivity), (2) વિઘટન (Decomposition), (3) શક્તિ પ્રવાહ (Energy Flow), અને (4) પોષકચક્ર (Nutrient Cycling).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઉ-વિ-શ-પો' (ઉત્પાદકતા, વિઘટન, શક્તિ, પોષકચક્ર)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "પ્રાથમિક ઉત્પાદકતા એટલે શું? તેના પ્રકારો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રકાશસંશ્લેષણ દરમિયાન વનસ્પતિઓ દ્વારા ચોક્કસ સમયગાળામાં પ્રતિ એકમ વિસ્તારમાં ઉત્પન્ન થતા જૈવભારના જથ્થાને પ્રાથમિક ઉત્પાદકતા કહે છે. તેના બે પ્રકાર છે: (1) કુલ પ્રાથમિક ઉત્પાદકતા (GPP) અને (2) શુદ્ધ પ્રાથમિક ઉત્પાદકતા (NPP).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રાથમિક એટલે 'પ્લાન્ટ્સ' (વનસ્પતિ) ની કમાણી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "GPP અને NPP વચ્ચેનો સંબંધ દર્શાવતું સૂત્ર સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સૂત્ર: NPP = GPP - R. અહીં, GPP એટલે પ્રકાશસંશ્લેષણ દ્વારા બનેલો કુલ જૈવભાર, R એટલે શ્વસન દરમિયાન થતો વ્યય, અને NPP એટલે શ્વસન બાદ વધેલો ચોખ્ખો જૈવભાર જે ઉપભોગીઓ માટે ઉપલબ્ધ હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ચોખ્ખો નફો (NPP) = કુલ આવક (GPP) - ખર્ચ (R)'</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિઘટન એટલે શું? તેના કાચા માલને શું કહેવાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જટિલ કાર્બનિક દ્રવ્યોનું અકાર્બનિક દ્રવ્યો (CO2, પાણી, પોષકતત્વો) માં રૂપાંતર થવાની પ્રક્રિયાને વિઘટન કહે છે. વિઘટન માટેના કાચા માલને 'મૃત અવશેષીય ઘટકો' (Detritus) કહે છે, જેમાં વનસ્પતિના ખરી પડેલા પાંદડા, છાલ અને પ્રાણીઓના મૃતદેહોનો સમાવેશ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિઘટન = કચરામાંથી કંચન (પોષકતત્વો) બનાવવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ખંડન (Fragmentation) અને ધોવાણ (Leaching) વચ્ચેનો તફાવત આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) ખંડન: અળસિયા જેવા મૃતભક્ષીઓ દ્વારા મૃત અવશેષીય ઘટકોને નાના કણોમાં તોડવાની ક્રિયા. (2) ધોવાણ: જલદ્રાવ્ય અકાર્બનિક પોષકતત્વોનું જમીનના સ્તરોમાં નીચે ઉતરી જવું અને અનુપલબ્ધ ક્ષારો તરીકે અવક્ષેપિત થવું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખંડન = ટુકડા કરવા, ધોવાણ = નીચે વહી જવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "હ્યુમિફિકેશન (Humification) ના બે લક્ષણો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) આ પ્રક્રિયા દ્વારા 'હ્યુમસ' (Humus) નામનો ઘેરા રંગનો અસ્ફટિકમય પદાર્થ બને છે. (2) તે સૂક્ષ્મજીવાણુકીય પ્રક્રિયા સામે અત્યંત પ્રતિરોધક છે અને તેનું વિઘટન ખૂબ જ ધીમા દરે થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હ્યુમસ = પોષકતત્વોનું ગોડાઉન (Reservoir).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિઘટન પર અસર કરતા રાસાયણિક પરિબળો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જો મૃત અવશેષીય ઘટકો લિગ્નિન અને કાઈટિન સભર હોય તો વિઘટનનો દર ધીમો હોય છે. પરંતુ જો તે નાઈટ્રોજન અને જલદ્રાવ્ય પદાર્થો (જેમ કે શર્કરા) થી સભર હોય તો વિઘટનનો દર ઝડપી હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લિગ્નિન-કાઈટિન = ધીમું, નાઈટ્રોજન-સુગર = ફાસ્ટ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "નિવસનતંત્રમાં ઉર્જાના પ્રવાહ માટેનો 10% નો નિયમ શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ નિયમ મુજબ, એક પોષક સ્તરમાંથી બીજા ઉચ્ચ પોષક સ્તરમાં માત્ર 10% ઉર્જા જ વહન પામે છે. બાકીની 90% ઉર્જા ઉષ્મા સ્વરૂપે પર્યાવરણમાં વ્યય પામે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પોષણ વધે તેમ ઉર્જા ઘટે (માત્ર 10% પાસ થાય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "તૃણધારી આહાર શૃંખલા (GFC) અને મૃત અવશેષીય આહાર શૃંખલા (DFC) નો પ્રારંભ ક્યાંથી થાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) GFC: તેની શરૂઆત સૂર્યપ્રકાશ મેળવતા લીલા ઉત્પાદકો (વનસ્પતિ) થી થાય છે. (2) DFC: તેની શરૂઆત મૃત કાર્બનિક દ્રવ્યો (કચરા) થી થાય છે, જેમાં વિઘટકો (ફૂગ અને બેક્ટેરિયા) મુખ્ય ભૂમિકા ભજવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: G = Green (લીલું), D = Dead (મૃત).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "સ્થાયી પાક (Standing Crop) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દરેક પોષક સ્તર ચોક્કસ સમયે જીવંત પદાર્થોનો કેટલોક જથ્થો ધરાવે છે, તેને સ્થાયી પાક કહેવામાં આવે છે. તેને એકમ વિસ્તારમાં જૈવભાર (Biomass) અથવા સજીવોની સંખ્યા દ્વારા માપવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સ્થાયી' એટલે હાજર સ્ટોક (Living material).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "ઉર્જાનો પિરામિડ હંમેશા સીધો જ કેમ હોય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કારણ કે ઉર્જાનો પ્રવાહ હંમેશા એકદિશ (Unidirectional) હોય છે. જ્યારે ઉર્જા એક પોષક સ્તરમાંથી બીજા સ્તરમાં જાય છે, ત્યારે દરેક પગથિયે ઉષ્મા તરીકે ઉર્જાનો વ્યય થાય છે, તેથી ઉચ્ચ સ્તરે ઉર્જા હંમેશા ઓછી જ હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉર્જા = 'Never Inverted' (ક્યારેય ઊંધો ન હોય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "સમુદ્રમાં જૈવભારનો પિરામિડ ઊંધો કેમ હોઈ શકે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સમુદ્રમાં ઉત્પાદકો (ફાઈટોપ્લાન્કટોન) નો જૈવભાર ઘણો ઓછો હોય છે, જ્યારે તેમને ખાતી માછલીઓનો જૈવભાર ઘણો વધારે હોય છે. આથી, પાયાનું સ્તર સાંકડું અને ઉપરનું સ્તર પહોળું બનતા પિરામિડ ઊંધો દેખાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાની વનસ્પતિ < મોટી માછલી = ઊંધો પિરામિડ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "પારિસ્થિતિક પિરામિડની કોઈપણ બે મર્યાદાઓ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) તે એવી જાતિઓનો સમાવેશ કરતો નથી જે બે કે તેથી વધુ પોષક સ્તરોમાં આવતી હોય (દા.ત. ચકલી). (2) તેમાં મૃતોપજીવીઓ (Decomposers) ને કોઈ સ્થાન આપવામાં આવ્યું નથી, ભલે તેઓ નિવસનતંત્રમાં મહત્વના હોય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મૃતોપજીવી આઉટ' અને 'ચકલી કન્ફ્યુઝ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "પ્રાથમિક અનુક્રમણ અને દ્વિતીયક અનુક્રમણ વચ્ચેનો મુખ્ય તફાવત શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રાથમિક અનુક્રમણ એવા વિસ્તારમાં થાય છે જ્યાં પહેલા ક્યારેય કોઈ જીવ નહોતો (દા.ત. નવો લાવા). દ્વિતીયક અનુક્રમણ એવા વિસ્તારમાં થાય છે જ્યાં અગાઉ વસવાટ હતો પણ કુદરતી આફત (આગ, પૂર) ને કારણે નાશ પામ્યો હોય. દ્વિતીયક અનુક્રમણ ઝડપી હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રાથમિક = ઝીરોથી શરૂઆત, દ્વિતીયક = રિ-સ્ટાર્ટ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "જલસંચક (Hydrarch) અને મરુસંચક (Xerarch) અનુક્રમણનો અંત ક્યાં થાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બંને પ્રકારના અનુક્રમણ અંતે મધ્યમ જલદ પરિસ્થિતિ (Mesic Condition) માં પરિણમે છે. એટલે કે ખૂબ જ ભીની (પાણીવાળી) કે અત્યંત સૂકી પરિસ્થિતિમાંથી તે મધ્યમ ભેજવાળી 'વન' (Forest) અવસ્થામાં રૂપાંતર પામે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગમે ત્યાંથી શરૂ કરો, પહોંચવાનું 'મેઝિક' (મધ્યમ) પર જ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "પાયાની જાતિ (Pioneer Species) એટલે શું? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉજ્જડ કે ખુલ્લા વિસ્તારમાં સૌ પ્રથમ આક્રમણ કરતી જાતિને પાયાની જાતિ કહે છે. ઉદાહરણ તરીકે: ખુલ્લા ખડકો પર 'લાઈકેન' અને પાણીમાં 'ફાઈટોપ્લાન્કટોન'.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાયાની જાતિ = નિવસનતંત્રની 'ઉદઘાટક' ટીમ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વાયુરૂપ ચક્ર અને અવસાદી ચક્ર વચ્ચેનો તફાવત ઉદાહરણ સાથે આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) વાયુરૂપ ચક્ર: પોષકતત્વોનો સંચયસ્થાન વાતાવરણમાં હોય છે (દા.ત. નાઈટ્રોજન, કાર્બન ચક્ર). (2) અવસાદી ચક્ર: પોષકતત્વોનો સંચયસ્થાન પૃથ્વીના પોપડામાં (Lithosphere) હોય છે (દા.ત. સલ્ફર, ફોસ્ફરસ ચક્ર).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વાયુ = હવા, અવસાદી = જમીન/ખડક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "ફોસ્ફરસ ચક્રનું નિવસનતંત્રમાં મહત્વ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફોસ્ફરસ એ જૈવિક પટલો (Biological membranes), ન્યુક્લીઈક એસિડ (DNA/RNA) અને સેલ્યુલર એનર્જી ટ્રાન્સફર સિસ્ટમ (ATP) નો મુખ્ય ઘટક છે. તે પ્રાણીઓના હાડકાં અને દાંતના બંધારણ માટે પણ જરૂરી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: P = પટલ, P = પ્રોસ્ફરસ, P = પાવર (ATP).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "નિવસનતંત્રીય સેવાઓ (Ecosystem Services) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નિવસનતંત્રીય પ્રક્રિયાઓના ઉત્પાદનોને 'નિવસનતંત્રીય સેવાઓ' કહે છે. દા.ત. હવા અને પાણીનું શુદ્ધિકરણ, દુષ્કાળ અને પૂરનું શમન, પરાગનયન, પોષક ચક્રણ અને મનોરંજક મૂલ્યો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુદરત દ્વારા આપણને મળતી 'ફ્રી ગિફ્ટ્સ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "રોબર્ટ કોન્સ્ટાન્ઝાએ કુદરતી સેવાઓની કિંમત કેટલી અંદાજી છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોબર્ટ કોન્સ્ટાન્ઝા અને તેમના સાથીદારોએ પર્યાવરણીય સેવાઓની સરેરાશ કિંમત વાર્ષિક 33 ટ્રિલિયન યુએસ ડોલર (US $33 trillion) અંદાજી છે, જે વૈશ્વિક ગ્રોસ નેશનલ પ્રોડક્ટ (US $18 trillion) કરતા લગભગ બમણી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુદરતનું બિલ = 33 ટ્રિલિયન (GNP કરતા ડબલ).</p></div>"
+    }
+  ]
 }

@@ -1068,4 +1068,111 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ELISA એ એન્ટિજન-એન્ટિબોડી આંતરક્રિયાના સિદ્ધાંત પર કાર્ય કરે છે. રોગકારકો દ્વારા થતા સંક્રમણની ઓળખ એન્ટિજન (પ્રોટીન, ગ્લાયકોપ્રોટીન) ની હાજરી અથવા રોગકારક વિરુદ્ધ બનેલા એન્ટિબોડીના નિદાન દ્વારા કરવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ELISA = એન્ટિજન-એન્ટિબોડીની જોડી.</p></div>"
     }
   ]
+},
+"11": {
+  "chapterName": "પ્રકરણ 11",
+  "chapterTitle": "સજીવો અને વસ્તી",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "પરિસ્થિતિવિદ્યાકીય સંગઠનના સ્તરો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સજીવોમાં જૈવિક સંગઠન નીચે મુજબના ચાર સ્તરોમાં જોવા મળે છે: ૧. સજીવ (Organism), ૨. વસ્તી (Population), ૩. સમુદાયો (Communities) અને ૪. જૈવવસ્તારો (Biomes).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'OPCB' યાદ રાખો (Organism, Population, Community, Biome).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "તાપમાનના આધારે યુરીથર્મલ અને સ્ટેનોથર્મલ સજીવો વચ્ચેનો તફાવત આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> યુરીથર્મલ સજીવો તાપમાનની ખૂબ મોટી મર્યાદા (Wide range) ને સહન કરી શકે છે, જ્યારે સ્ટેનોથર્મલ સજીવો તાપમાનની ખૂબ ઓછી મર્યાદા (Narrow range) માં જ જીવંત રહી શકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'યુરી' એટલે 'વિશાળ' (Wide) અને 'સ્ટેનો' એટલે 'સાંકડું' (Narrow).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "પ્રકાશ સજીવો પર કેવી રીતે અસર કરે છે? બે ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રકાશ વનસ્પતિઓમાં પ્રકાશસંશ્લેષણ માટે અનિવાર્ય છે. ઉપરાંત, તે વનસ્પતિમાં પુષ્પોદભવ (દીપ્તિકાળ) અને પ્રાણીઓમાં પ્રજનન તથા સ્થળાંતર માટેની સમય સૂચક પ્રવૃત્તિઓનું નિયમન કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પ્રકાશ = ખોરાક (Photo) + સમય (Timing)'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "અજૈવિક પરિબળો સામેના પ્રતિચારોમાં 'નિયમન' (Regulate) કરવું એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કેટલાક સજીવો બાહ્ય પર્યાવરણ બદલાવા છતાં પોતાના શરીરનું તાપમાન અને આસૃતિ સાંદ્રતા જાળવી રાખવાની ક્ષમતા ધરાવે છે, જેને નિયમન કહે છે. દા.ત. પક્ષીઓ અને સસ્તન પ્રાણીઓ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'AC જેવું કામ' - બહાર ભલે ગમે તે હોય, અંદરનું ફિક્સ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "સુષુપ્તિ (Diapause) એટલે શું? તેનું ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રતિકૂળ પરિસ્થિતિઓમાં સજીવોના વિકાસમાં આવતા કામચલાઉ વિરામ કે થોભવાની અવસ્થાને સુષુપ્તિ કહે છે. ઉદાહરણ તરીકે, તળાવોમાં જોવા મળતી પ્રાણીપ્લવકો (Zooplanktons) ની ઘણી જાતિઓ સુષુપ્તિ અવસ્થા ધારણ કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Pause Button' - મુશ્કેલ સમયમાં વિકાસ અટકાવી દેવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "કાંગારુ ઉંદર રણમાં પાણીની અછત સામે કેવી રીતે અનુકૂલિત છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઉત્તર અમેરિકાના રણમાં કાંગારુ ઉંદર પોતાની આંતરિક ચરબીના ઓક્સિડેશન દ્વારા પાણી મેળવે છે (જેમાં આડપેદાશ તરીકે પાણી મળે છે) અને તે પોતાના મૂત્રને ખૂબ જ સાંદ્ર બનાવવાની ક્ષમતા ધરાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ચરબીનું પાણી' + 'સાંદ્ર મૂત્ર' = પાણીની બચત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "એલનનો નિયમ (Allen's Rule) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઠંડી આબોહવા ધરાવતા વિસ્તારમાં રહેતા સસ્તન પ્રાણીઓના કાન અને ઉપાંગો ટૂંકા હોય છે, જેથી ઉષ્માનો વ્યય (Heat loss) ઘટાડી શકાય. આને એલનનો નિયમ કહે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ટૂંકા અંગો = ઓછી ઠંડી લાગે'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ઊંચાઈ પર થતી બીમારી (Altitude Sickness) ના લક્ષણો અને તેનાથી બચવા શરીર શું કરે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> લક્ષણો: ઉબકા, થાક અને હૃદયના ધબકારા વધવા. શરીર આને પહોંચી વળવા માટે રક્તકણો (RBC) ના ઉત્પાદનમાં વધારો કરે છે અને હિમોગ્લોબિનની જોડાણ ક્ષમતા ઘટાડે છે તથા શ્વસન દરમાં વધારો કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વધારે RBC + ફાસ્ટ શ્વાસ' = ઓક્સિજનની પૂર્તિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વસ્તીના કોઈપણ ચાર ગુણધર્મો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૧. જન્મદર (Natality), ૨. મૃત્યુદર (Mortality), ૩. લિંગ પ્રમાણ (Sex Ratio), ૪. વય વિતરણ (Age distribution).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'જન્મ-મૃત્યુ અને સ્ત્રી-પુરુષનું ગણિત' એટલે વસ્તીના ગુણધર્મ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વસ્તી ગીચતાને અસર કરતા ચાર મુખ્ય પરિબળો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૧. જન્મદર (B), ૨. મૃત્યુદર (D), ૩. અંતઃસ્થળાંતર (I), ૪. બહિઃસ્થળાંતર (E).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (B + I) વસ્તી વધારે, (D + E) વસ્તી ઘટાડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "ચરઘાતાંકીય વૃદ્ધિ (Exponential Growth) નું સમીકરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> dN/dt = (b - d) × N. જો (b - d) = r લઈએ, તો dN/dt = rN. જ્યાં N = વસ્તી ગીચતા, r = પ્રાકૃતિક વધારાનો આંતરિક દર.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'અનલિમિટેડ ખોરાક = J આકારનો ગ્રાફ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વહાલસ્ટ-પર્લ લોજિસ્ટિક વૃદ્ધિનું સૂત્ર જણાવી 'K' શું દર્શાવે છે તે લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સૂત્ર: dN/dt = rN [ (K - N) / K ]. અહીં 'K' એટલે 'વહન ક્ષમતા' (Carrying Capacity) જે દર્શાવે છે કે પર્યાવરણ મહત્તમ કેટલા સજીવોને સાચવી શકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'K = ક્ષમતા' (Capacity), લિમિટેડ સંસાધનોમાં S આકારનો ગ્રાફ મળે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "પરોપજીવી સજીવોમાં જોવા મળતા બે અનુકૂલનો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૧. બિનજરૂરી સંવેદી અંગોનો અભાવ, ૨. યજમાન સાથે વળગી રહેવા માટે ગ્રાહક અંગો કે ચૂષકોની હાજરી, ૩. પાચનતંત્રનો લોપ અને ૪. ઉચ્ચ પ્રજનન ક્ષમતા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઓછું પાચન, વધુ પ્રજનન' - પરોપજીવીની ઓળખ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "સહભોજિતા (Commensalism) એટલે શું? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એવી આંતરક્રિયા જેમાં એક જાતિને લાભ થાય છે અને બીજી જાતિને કોઈ ફાયદો કે નુકસાન થતું નથી (+, 0). દા.ત. આંબાની ડાળી પર ઉગતી ઓર્કિડ વનસ્પતિ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એકનું ભલું, બીજાનું કઈ નહીં' (Plus-Zero).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "ગૌસનો 'સ્પર્ધાત્મક નિષેધનો નિયમ' (Competitive Exclusion Principle) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એક જ પ્રકારના સંસાધનો માટે સ્પર્ધા કરતી બે નજીકની સંબંધિત જાતિઓ લાંબા સમય સુધી સાથે રહી શકતી નથી અને અંતે સ્પર્ધાત્મક રીતે ઉતરતી જાતિ વિલુપ્ત થઈ જાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'શક્તિશાળી જીતશે, નબળો જશે' - ગૌસનો નિયમ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "ભક્ષણ (Predation) ના બે મહત્ત્વના ફાયદા જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૧. ઉર્જાના વહન માટે માર્ગ પૂરો પાડે છે. ૨. ભક્ષ્યની વસ્તીનું નિયંત્રણ કરે છે, જેથી નિવસનતંત્રમાં સંતુલન જળવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વાઘ વસ્તી કંટ્રોલ કરે' - ભક્ષણ જરૂરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "અંડ પરોપજીવન (Brood Parasitism) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આમાં પરોપજીવી પક્ષી પોતાના ઈંડા યજમાનના માળામાં મૂકે છે અને યજમાન તેને પોતાના સમજીને સેવે છે. દા.ત. કોયલ પોતાના ઈંડા કાગડાના માળામાં મૂકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બીજાના ઘરે મહેમાનગીરી' - કોયલ સ્ટાઈલ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "સહોપકારિતા (Mutualism) ના બે ઉદાહરણો આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ૧. લાઈકેન (લીલ અને ફૂગ વચ્ચેનું જોડાણ). ૨. માયકોરાઈઝા (ફૂગ અને ઉચ્ચ કક્ષાની વનસ્પતિના મૂળ વચ્ચેનું જોડાણ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સાથ-સાથ' (Plus-Plus) બંનેને ફાયદો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "વસ્તી ગીચતાના માપન માટે 'પગલાંની છાપ' અને 'મળના ટુકડા' નો ઉપયોગ ક્યારે થાય છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે પ્રાણીઓની સીધી ગણતરી અશક્ય કે ખૂબ મુશ્કેલ હોય ત્યારે પરોક્ષ રીતે ગણતરી કરવામાં આવે છે. દા.ત. વાઘની વસ્તી ગણતરી માટે તેના પગાંક (Pugmarks) અને મળના નમૂનાનો ઉપયોગ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પરોક્ષ ગણતરી' - જોવા મળે નહીં છતાં ખબર પડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "એમેન્સાલિઝમ (Amensalism) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ એક એવી આંતરક્રિયા છે જેમાં એક જાતિને નુકસાન થાય છે (-) જ્યારે બીજી જાતિને કોઈ અસર થતી નથી (0). દા.ત. પેનિસિલિયમ ફૂગ બેક્ટેરિયાની વૃદ્ધિ અટકાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એકનું નુકસાન, બીજાને જલસા પણ નહીં ને દુઃખ પણ નહીં' (Minus-Zero).</p></div>"
+    }
+  ]
 }

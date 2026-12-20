@@ -1282,4 +1282,113 @@ var Std12_Biology_2_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોબર્ટ કોન્સ્ટાન્ઝા અને તેમના સાથીદારોએ પર્યાવરણીય સેવાઓની સરેરાશ કિંમત વાર્ષિક 33 ટ્રિલિયન યુએસ ડોલર (US $33 trillion) અંદાજી છે, જે વૈશ્વિક ગ્રોસ નેશનલ પ્રોડક્ટ (US $18 trillion) કરતા લગભગ બમણી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કુદરતનું બિલ = 33 ટ્રિલિયન (GNP કરતા ડબલ).</p></div>"
     }
   ]
+},
+"13": {
+  "chapterName": "પ્રકરણ 13",
+  "chapterTitle": "જૈવ-વિવિધતા અને સંરક્ષણ",
+  "questionType": "ટૂંક જવાબી પ્રશ્નો (2 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "જૈવ-વિવિધતા શબ્દ કોણે પ્રચલિત કર્યો? તેના મુખ્ય ત્રણ સ્તરો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સામાજિક જીવવિજ્ઞાની એડવર્ડ વિલ્સન દ્વારા જૈવ-વિવિધતા શબ્દ પ્રચલિત કરવામાં આવ્યો હતો. જૈવ-વિવિધતાના મુખ્ય ત્રણ સ્તરો છે: (1) જનીનિક વિવિધતા (Genetic Diversity), (2) જાતિ વિવિધતા (Species Diversity), અને (3) પરિસ્થિતિકીય વિવિધતા (Ecological Diversity).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'વિલ્સન એટલે વિવિધતાનો વિલ' - જનીન, જાતિ અને પરિસ્થિતિ (G.S.E. - Genetic, Species, Ecological).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "જનીનિક વિવિધતા એટલે શું? ઉદાહરણ આપી સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એક જ જાતિ પોતાની વિતરણ મર્યાદામાં જનીનિક સ્તરે ખૂબ વધારે વિવિધતા દર્શાવી શકે તેને જનીનિક વિવિધતા કહે છે. ઉદાહરણ તરીકે: હિમાલયના વિવિધ વિસ્તારોમાં ઉગતી 'રાઉવોલ્ફિયા વોમિટોરિયા' વનસ્પતિમાં રહેલા સક્રિય રસાયણ 'રિસરપિન' ની ક્ષમતા અને સાંદ્રતામાં વિવિધતા જોવા મળે છે. ભારતમાં ચોખાની 50,000 થી વધુ અને કેરીની 1,000 થી વધુ જાતો જોવા મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાઉવોલ્ફિયા = રિસરપિન + ચોખા (50k) + કેરી (1k).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "જાતિ વિવિધતા એટલે શું? ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ વિવિધતા જાતિના સ્તરે જોવા મળે છે. ઉદાહરણ તરીકે: પશ્ચિમ ઘાટના ઉભયજીવી જાતિઓની વિવિધતા પૂર્વ ઘાટ કરતા ઘણી વધારે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પશ્ચિમ ઘાટ > પૂર્વ ઘાટ (ઉભયજીવીઓ માટે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "પરિસ્થિતિકીય વિવિધતાના ઉદાહરણો ભારતના સંદર્ભમાં આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભારત દેશમાં રણપ્રદેશો, વર્ષાવનો, દરિયાકિનારાના ક્ષારયુક્ત પ્રદેશો (મેન્ગ્રુવ્ઝ), પરવાળાના ટાપુઓ, ભેજવાળી જમીન અને પર્વતીય ઘાસના મેદાનો જેવી નિવસનતંત્રીય વિવિધતા જોવા મળે છે. નોર્વે જેવા સ્કેન્ડિનેવિયન દેશો કરતા ભારતની પરિસ્થિતિકીય વિવિધતા વધારે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારત > નોર્વે (નિવસનતંત્રની બાબતમાં).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "રોબર્ટ મે ના અંદાજ મુજબ પૃથ્વી પર જાતિઓની સંખ્યા કેટલી છે? ભારતમાં તેની સ્થિતિ શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> રોબર્ટ મે ના વૈજ્ઞાનિક અંદાજ મુજબ પૃથ્વી પર જાતિઓની કુલ સંખ્યા લગભગ 70 લાખ (7 million) છે. ભારતમાં વિશ્વના જમીન વિસ્તારનો માત્ર 2.4% ભાગ છે, પરંતુ તેની જૈવ-વિવિધતા વિશ્વની કુલ વિવિધતાના 8.1% છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મે (May) = 70 લાખ. ભારત = 2.4% જમીન vs 8.1% જૈવ-વિવિધતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "અક્ષાંશીય ઢોળાવ (Latitudinal Gradients) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સામાન્ય રીતે વિષુવવૃત્તથી ધ્રુવ પ્રદેશ તરફ જઈએ તેમ જાતિ વિવિધતા ઘટતી જાય છે. ઉષ્ણ કટિબંધ (23.5° ઉ. થી 23.5° દ.) માં સમશીતોષ્ણ કે ધ્રુવીય પ્રદેશો કરતા વધારે જાતિઓ જોવા મળે છે. ઉદાહરણ તરીકે, કોલંબિયા (વિષુવવૃત્ત પાસે) માં 1400 પક્ષીઓની જાતિઓ છે, જ્યારે ન્યૂયોર્ક (41° ઉ.) માં 105 જાતિઓ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિષુવવૃત્ત (વધારે) → ધ્રુવ (ઓછી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "એલેક્ઝાન્ડર વોન હમ્બોલ્ટનો 'જાતિ-વિસ્તાર સંબંધ' સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હમ્બોલ્ટના અવલોકન મુજબ, કોઈપણ પ્રદેશમાં સંશોધન વિસ્તાર વધારવાની સાથે જાતિ સમૃદ્ધિમાં વધારો થાય છે, પરંતુ તે અમુક મર્યાદા સુધી જ હોય છે. તેનો ગ્રાફ લંબચોરસ અતિવલય (Rectangular hyperbola) મળે છે. લોગ સ્કેલ પર સમીકરણ: log S = log C + Z log A (જ્યાં S=જાતિ સમૃદ્ધિ, A=વિસ્તાર, Z=ઢાળ, C=Y-આંતરછેદ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હમ્બોલ્ટ = Hyperbola. log S = log C + Z log A.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "નિવસનતંત્રમાં 'સ્થિર સમુદાય' ના લક્ષણો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) સ્થિર સમુદાયની ઉત્પાદકતામાં વર્ષે-વર્ષે બહુ ફેરફાર થવો જોઈએ નહીં. (2) તે પ્રાસંગિક વિક્ષેપો (કુદરતી કે માનવસર્જિત) સામે પ્રતિરોધક અથવા પુનઃપ્રાપ્તિ ક્ષમતા ધરાવતો હોવો જોઈએ. (3) તે પરજાત જાતિઓના આક્રમણ સામે અવરોધક હોવો જોઈએ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્થિર = ના ફેરફાર + પ્રતિરોધક + નો આક્રમણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "પોલ એહરલિચની 'રીવેટ પોપર પરિકલ્પના' (Rivet Popper Hypothesis) શું છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એહરલિચે વિમાનના ઉદાહરણ દ્વારા સમજાવ્યું કે વિમાન એ નિવસનતંત્ર છે અને તેના ભાગોને જોડતા 'રીવેટ' (ખિલ્લા) એ વિવિધ જાતિઓ છે. જો મુસાફરો એક પછી એક રીવેટ કાઢતા જાય (જાતિઓ લુપ્ત થાય), તો શરૂઆતમાં વિમાનને અસર નહીં થાય, પણ જો પાંખના રીવેટ (મુખ્ય જાતિઓ) કાઢી નાખવામાં આવે, તો વિમાન (નિવસનતંત્ર) જોખમમાં મુકાઈ જાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિમાન = નિવસનતંત્ર, રીવેટ = જાતિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "IUCN રેડ લિસ્ટ (2004) મુજબ લુપ્ત થયેલી કેટલીક જાતિઓના ઉદાહરણો આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> છેલ્લા 500 વર્ષોમાં 784 જાતિઓ લુપ્ત થઈ છે. મુખ્ય ઉદાહરણો: ડૂડો (મોરેશિયસ), ક્વાગા (આફ્રિકા), થાઈલેસીન (ઓસ્ટ્રેલિયા), સ્ટીલર સી કાઉ (રશિયા) અને વાઘની ત્રણ ઉપજાતિઓ (બાલી, જવાન, કેસ્પિયન).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડૂડો-M, ક્વાગા-A, થાઈ-AU, સ્ટીલર-R.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "જૈવ-વિવિધતાના નુકસાન માટેના 'ધી ઈવિલ ક્વાર્ટ્રેટ' (The Evil Quartet) ના ચાર મુખ્ય કારણો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) વસવાટી નાશ અને અવખંડન (Habitat Loss and Fragmentation), (2) અતિશોષણ (Over-exploitation), (3) વિદેશી જાતિઓનું આક્રમણ (Alien Species Invasions), (4) સહ-લુપ્તતા (Co-extinctions).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: H.O.A.C (Habitat, Over-exploitation, Alien, Co-extinction).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "એમેઝોન વર્ષાવનોને 'પૃથ્વીના ફેફસાં' શા માટે કહેવામાં આવે છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> દક્ષિણ અમેરિકાના વિશાળ એમેઝોન વર્ષાવનો પૃથ્વીના વાતાવરણમાં કુલ ઓક્સિજનના લગભગ 20% ઓક્સિજન પ્રકાશસંશ્લેષણ દ્વારા મુક્ત કરે છે, તેથી તેમને 'પૃથ્વીના ફેફસાં' (Lungs of the planet) કહેવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એમેઝોન = 20% O2 = ફેફસાં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિદેશી જાતિઓના આક્રમણના બે ઉદાહરણો આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) નાઈલ પર્ચ (Nile Perch) ને પૂર્વ આફ્રિકાના વિક્ટોરિયા સરોવરમાં દાખલ કરાતા ત્યાંની 200 થી વધુ સિચલિડ માછલીઓ લુપ્ત થઈ. (2) ગાજર ઘાસ (પાર્થિનિયમ), લેન્ટાના (ગંધારી) અને જળકુંભી (આઈકોર્નિયા) જેવી નીંદણ જાતિઓએ સ્થાનિક વનસ્પતિઓને નુકસાન પહોંચાડ્યું છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નાઈલ પર્ચ → વિક્ટોરિયાની માછલી ગઈ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "સહ-લુપ્તતા (Co-extinction) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે કોઈ એક જાતિ લુપ્ત થાય ત્યારે તેની સાથે જોડાયેલી બીજી પરાવલંબી વનસ્પતિ કે પ્રાણી જાતિ પણ ફરજિયાતપણે લુપ્ત થાય છે. ઉદાહરણ તરીકે: યજમાન માછલી લુપ્ત થાય તો તેના પર રહેતા પરોપજીવીઓ પણ લુપ્ત થાય. વનસ્પતિ-પરાગનયનકર્તાના સંબંધોમાં પણ આવું જોવા મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક જશે તો બીજાને સાથે લેતું જશે (સહ-લુપ્તતા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "જૈવ-વિવિધતાના સંરક્ષણ માટેના 'સંકુચિત ઉપયોગિતાવાદી' (Narrowly Utilitarian) કારણો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> માનવી પ્રકૃતિમાંથી સીધા આર્થિક ફાયદા મેળવે છે જેમ કે: ખોરાક (ધાન્ય, ફળ), બળતણ, રેસાઓ, બાંધકામ સામગ્રી, ઔદ્યોગિક ઉત્પાદનો (ડાય, રાળ, ગુંદર) અને ઔષધો. હાલમાં બજારમાં વેચાતી 25% થી વધુ દવાઓ વનસ્પતિઓમાંથી મેળવવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંકુચિત = સીધો આર્થિક ફાયદો (રોકડા રૂપિયા!).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "વ્યાપક ઉપયોગિતાવાદી (Broadly Utilitarian) દ્રષ્ટિકોણ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ દ્રષ્ટિકોણ મુજબ જૈવ-વિવિધતા નિવસનતંત્રની ઘણી સેવાઓમાં મહત્વનો ભાગ ભજવે છે. જેમ કે: ઓક્સિજનનું ઉત્પાદન, પરાગનયન (પરાગનયનકર્તા દ્વારા), જમીનનું ધોવાણ અટકાવવું, અને સૌંદર્યલક્ષી આનંદ (પક્ષીઓનો કલરવ, ફૂલો ખીલવા).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યાપક = કુદરતી સેવાઓ જેની કિંમત આંકી શકાય નહીં.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "સ્વ-સ્થાન સંરક્ષણ (In-situ Conservation) એટલે શું? તેના ઉદાહરણો આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે સજીવોને તેમના કુદરતી નિવાસસ્થાનમાં જ સુરક્ષિત કરવામાં આવે, તેને સ્વ-સ્થાન સંરક્ષણ કહે છે. ઉદાહરણ તરીકે: જૈવ-આરક્ષિત ક્ષેત્રો (Biosphere reserves), રાષ્ટ્રીય ઉદ્યાનો (National parks), અભયારણ્યો (Sanctuaries) અને પવિત્ર ઉપવનો (Sacred groves).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: In-situ = ઘરની અંદર (કુદરતી આવાસમાં).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "બાહ્ય-સ્થાન સંરક્ષણ (Ex-situ Conservation) એટલે શું? તેના ઉદાહરણો આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> સંકટમાં મુકાયેલા પ્રાણીઓ અને વનસ્પતિઓને તેમના કુદરતી આવાસમાંથી બહાર કાઢીને કોઈ ખાસ જગ્યાએ સુરક્ષિત રાખવામાં આવે અને તેમની સંભાળ લેવાય તેને બાહ્ય-સ્થાન સંરક્ષણ કહે છે. ઉદાહરણ તરીકે: પ્રાણીઉદ્યાન (Zoos), વનસ્પતિ ઉદ્યાન (Botanical gardens), વન્યજીવ સફારી પાર્ક, બીજ બેંક (Seed bank).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Ex-situ = ઘરની બહાર (ખાસ સુરક્ષિત જગ્યાએ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "જૈવ-વિવિધતાના હોટસ્પોટ્સ (Hotspots) એટલે શું? કુલ કેટલા હોટસ્પોટ્સ છે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એવા વિસ્તારો કે જ્યાં જાતિ સમૃદ્ધિ ખૂબ ઊંચી હોય અને ઉચ્ચ સ્તરની સ્થાનિકતા (Endemism) જોવા મળતી હોય તેને હોટસ્પોટ્સ કહે છે. શરૂઆતમાં 25 હોટસ્પોટ્સ હતા, પરંતુ હવે વિશ્વમાં કુલ 34 જૈવ-વિવિધતા હોટસ્પોટ્સ છે. ભારતમાં પશ્ચિમ ઘાટ અને શ્રીલંકા, ઇન્ડો-બર્મા અને હિમાલય મુખ્ય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હોટસ્પોટ = 34. (ભારતમાં 3 - પશ્ચિમ ઘાટ, હિમાલય, ઇન્ડો-બર્મા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "પવિત્ર ઉપવનો (Sacred Groves) ના ઉદાહરણો આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ભારતમાં પવિત્ર ઉપવનો સંરક્ષણની જૂની પરંપરા છે. ઉદાહરણ તરીકે: (1) મેઘાલયમાં ખાસી અને જૈંતિયા ટેકરીઓ, (2) રાજસ્થાનમાં અરવલ્લીની ટેકરીઓ, (3) કર્ણાટક અને મહારાષ્ટ્રના પશ્ચિમ ઘાટ, (4) મધ્યપ્રદેશના સરગુજા, ચંદા અને બસ્તર વિસ્તારો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખાસી (મેઘાલય), અરવલ્લી (રાજસ્થાન), બસ્તર (MP).</p></div>"
+    }
+  ]
 }
+
+};

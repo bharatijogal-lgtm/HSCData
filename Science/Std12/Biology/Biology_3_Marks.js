@@ -408,4 +408,86 @@ var Std12_Biology_3_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) DNA નું અલગીકરણ કરવું. (2) રિસ્ટ્રીક્શન એન્ડોન્યુક્લિયેઝ દ્વારા DNA ના ટુકડા કરવા. (3) ઈલેક્ટ્રોફોરેસિસ દ્વારા ટુકડાઓનું અલગીકરણ. (4) સધર્ન બ્લોટિંગ (નાઈટ્રોસેલ્યુલોઝ પેપર પર સ્થાનાંતરણ). (5) રેડિયોએક્ટિવ VNTR પ્રોબ દ્વારા હાઈબ્રિડાઈઝેશન. (6) ઓટોરેડિયોગ્રાફી દ્વારા DNA બેન્ડ્સની ઓળખ કરવી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Isolation -> Digestion -> Separation -> Blotting -> Hybridization.</p></div>"
     }
   ]
+},
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "ઉદ્વિકાસ",
+  "questionType": "મુદ્દાસર પ્રશ્નો (3 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "એસ.એલ. મિલરના પ્રયોગની આકૃતિ સહ સમજૂતી આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મિલરે 1953માં પ્રયોગશાળામાં પૃથ્વીના આદિ વાતાવરણ જેવી સ્થિતિ સર્જી. તેમણે બંધ ફ્લાસ્કમાં CH4, H2, NH3 અને પાણીની વરાળ (2:1:2) લઈ 800°C તાપમાને ઇલેક્ટ્રોડ્સ દ્વારા વિદ્યુત વિસર્જન કર્યું. થોડા દિવસો પછી તેમને એમિનો એસિડ્સ જેવા જટિલ કાર્બનિક પદાર્થો મળ્યા. આ સાબિત કરે છે કે અકાર્બનિક પદાર્થોમાંથી રાસાયણિક ઉદ્વિકાસ દ્વારા જીવનની શરૂઆત થઈ શકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'CH NH H2O' (મિથેન, એમોનિયા, હાઇડ્રોજન, વરાળ) યાદ રાખો. પ્રમાણ: 212. પરિણામ: એમિનો એસિડ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "સમમૂલક અંગો (Homologous Organs) એટલે શું? ઉદાહરણ આપી સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે અંગોની પાયાની રચના અને ઉત્પત્તિ સમાન હોય પરંતુ તેમના કાર્યો જુદા જુદા હોય તેને સમમૂલક અંગો કહે છે. તે અપસારી ઉદ્વિકાસ (Divergent Evolution) સૂચવે છે. ઉદાહરણ: (1) વહેલ, ચમચીબિલાડુ, ચિત્તો અને માનવના અગ્રઉપાંગોના અસ્થિઓની ગોઠવણી સમાન છે. (2) વનસ્પતિમાં બોગનવેલના કાંટા અને શક્કરટેટીના સૂત્રો.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમમૂલક = 'સમાન રચના - જુદા કાર્ય' (S-D). ટ્રીક: 'સમરજ' (સમાન રચના, જ-જુદું કાર્ય).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "કાર્યસદ્રશ અંગો (Analogous Organs) વિશે ટૂંકનોંધ લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જે અંગોના કાર્યો સમાન હોય પરંતુ તેમની પાયાની રચના અને ઉત્પત્તિ જુદી જુદી હોય તેને કાર્યસદ્રશ અંગો કહે છે. તે અભિસારી ઉદ્વિકાસ (Convergent Evolution) સૂચવે છે. ઉદાહરણ: (1) પતંગિયા અને પક્ષીની પાંખ (2) ઓક્ટોપસ અને સસ્તનની આંખ (3) પેન્ગ્વિન અને ફ્લિપર્સ (4) શક્કરિયા (મૂળ) અને બટાટા (પ્રકાંડ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાર્યસદ્રશ = 'જુદી રચના - સમાન કાર્ય' (D-S). ટ્રીક: 'કાસકા' (કાર્ય સમાન, કા-કાર્યસદ્રશ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "અનુકૂલિત પ્રસરણ (Adaptive Radiation) ડાર્વિનની ફિંચના ઉદાહરણ દ્વારા સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> એક જ ભૌગોલિક વિસ્તારમાં એક પૂર્વજ જાતિમાંથી શરૂ કરીને વિવિધ દિશામાં નવા સ્વરૂપોના ઉદ્વિકાસની પ્રક્રિયાને અનુકૂલિત પ્રસરણ કહે છે. ડાર્વિને ગાલાપાગોસ ટાપુ પર જોયું કે મૂળભૂત બીજભક્ષી ફિંચમાંથી ખોરાકની આદતો મુજબ ચાંચના આકારમાં ફેરફાર થતા ગયા, જેથી તે કીટકભક્ષી અને શાકાહારી ફિંચમાં રૂપાંતરિત થઈ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એક કેન્દ્રમાંથી બધી બાજુ ફેલાવું' એટલે અનુકૂલિત પ્રસરણ. ટ્રીક: ફિંચ = ચાંચનો બદલાવ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ઔદ્યોગિક મેલેનિઝમ (Industrial Melanism) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ઇંગ્લેન્ડમાં 1850માં ઉદ્યોગીકરણ પહેલા સફેદ પાંખવાળા ફૂદાં વધુ હતા કારણ કે વૃક્ષો પર સફેદ લાઈકેન હતી. ઉદ્યોગીકરણ પછી (1920), ધુમાડાને કારણે થડ કાળા પડ્યા અને લાઈકેન નાશ પામી, પરિણામે કાળા પાંખવાળા (મેલેનાઇઝ્ડ) ફૂદાં શિકારીઓથી બચી ગયા અને તેમની સંખ્યા વધી. આ પ્રાકૃતિક પસંદગીનું શ્રેષ્ઠ ઉદાહરણ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાઈકેન ગઈ = સફેદ ફૂદાં ગયા, કાળા ફૂદાં વધ્યા. 'Survival of the fittest'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "લેમાર્કવાદ (Lamarckism) અને તેની ખામી જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જીન બેપ્ટિસ્ટ લેમાર્કના મતે ઉદ્વિકાસ અંગોના વપરાશ અને અવિશ્વાસ (Use and Disuse) પર આધારિત છે. ઉદાહરણ: જિરાફે ઉંચા વૃક્ષોના પાંદડા ખાવા ગરદન લાંબી કરી, જે વારસામાં ઉતરી. ખામી: ઉપાર્જિત લક્ષણો હંમેશા વારસામાં ઉતરતા નથી, જે પાછળથી અગસ્ત વિઝમેને ઉંદરની પૂંછડી કાપવાના પ્રયોગ દ્વારા સાબિત કર્યું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લેમાર્ક = 'વપરાશનો સિદ્ધાંત' + 'જિરાફની ગરદન'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "હ્યુગો દ વરીસનો વિકૃતિવાદ (Mutation Theory) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> હ્યુગો દ વરીસે ઇવનિંગ પ્રિમરોઝ પર પ્રયોગો કર્યા. તેમના મતે ઉદ્વિકાસ નાની નાની ભિન્નતાઓને કારણે નહીં પણ મોટી વિકૃતિ (Mutation) ને કારણે થાય છે. વિકૃતિ અચાનક, અનિશ્ચિત અને દિશાહીન હોય છે. તેમણે તેને 'સાલ્ટેશન' (Saltation) એટલે કે એક જ ટપ્પામાં મોટી વિકૃતિ તરીકે ઓળખાવ્યું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હ્યુગો = 'મોટો કુદકો' (Saltation). ડાર્વિન = ધીમે ધીમે, હ્યુગો = ફટાફટ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "હાર્ડી-વેઈનબર્ગ સિદ્ધાંત (Hardy-Weinberg Principle) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ સિદ્ધાંત મુજબ, એક મોટી વસ્તીમાં જનીન પ્રકારની આવૃત્તિઓ પેઢી દર પેઢી સ્થિર રહે છે જો ઉદ્વિકાસીય પરિબળો ગેરહાજર હોય. તેનું સમીકરણ: p² + 2pq + q² = 1. જ્યાં p અને q એ એલેલની આવૃત્તિ છે. જો આ સરવાળો 1 ના થાય, તો તેનો અર્થ છે કે ઉદ્વિકાસ થઈ રહ્યો છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: H-W Principle = 'No Change = No Evolution'. સૂત્ર: (p+q)² = 1.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "હાર્ડી-વેઈનબર્ગ સંતુલનને અસર કરતા પાંચ પરિબળો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાંચ પરિબળો હાર્ડી-વેઈનબર્ગ સંતુલનને ખોરવે છે: (1) જનીન પ્રવાહ (Gene Flow) (2) જનીનિક વિચલન (Genetic Drift) (3) વિકૃતિ (Mutation) (4) જનીનિક પુનઃસંયોજન (Genetic Recombination) (5) પ્રાકૃતિક પસંદગી (Natural Selection).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'G-G-M-R-N' -> Flow, Drift, Mutation, Recombination, Natural Selection.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "પ્રાકૃતિક પસંદગીના ત્રણ પ્રકારો આકૃતિના વર્ણન સહ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) સ્થાયીકરણ પસંદગી: મધ્યમ કદના લક્ષણો વધુ પસંદ પામે છે. (2) દિશાકીય પસંદગી: કોઈ એક છેડાનું લક્ષણ પસંદ પામે છે (દા.ત. મેલેનિઝમ). (3) વિક્ષેપક પસંદગી: બંને છેડાના લક્ષણો પસંદ પામે છે અને મધ્યમ લક્ષણ ઘટે છે, જે નવી જાતિ નિર્માણ તરફ દોરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્થાયી = વચ્ચે, દિશાકીય = એક બાજુ, વિક્ષેપક = બે બાજુ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "જનીનિક વિચલન (Genetic Drift) અને સ્થાપક અસર (Founder Effect) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> નાની વસ્તીમાં આકસ્મિક રીતે જનીન આવૃત્તિમાં થતા ફેરફારને જનીનિક વિચલન કહે છે. જ્યારે મૂળ વસ્તીમાંથી કેટલાક સભ્યો દૂર જઈ નવી વસ્તી સ્થાપે છે, ત્યારે નવી વસ્તીનું જનીન બંધારણ મૂળ વસ્તી કરતા તદ્દન જુદું હોઈ શકે છે. આને સ્થાપક અસર કહે છે અને તે સભ્યોને સ્થાપકો (Founders) કહેવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Drift = બાય ચાન્સ ફેરફાર. Founder = નવા ગામમાં નવા સ્થાપક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "ભૂસ્તરશાસ્ત્રીય સમયપત્રકમાં પૃષ્ઠવંશીઓના ઉદ્વિકાસનો સંક્ષિપ્ત અહેવાલ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આશરે 500 mya અપૃષ્ઠવંશીઓ અસ્તિત્વમાં આવ્યા. 350 mya જડબા વગરની માછલીઓ અને 320 mya સમુદ્રી નીંદણ ઉદભવ્યું. સૌ પ્રથમ ઉભયજીવીઓ લોબફિન્સ (Coelacanth) માંથી ઉતરી આવ્યા. ત્યારબાદ સરીસૃપો આવ્યા જે જમીન પર ઈંડા મૂકતા. સરીસૃપોમાંથી ડાયનાસોર (દા.ત. Tyrannosaurus rex) ઉદભવ્યા અને 65 mya અચાનક લુપ્ત થયા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 500-350-320-65. માછલી -> ઉભયજીવી -> સરીસૃપ -> ડાયનાસોર ગયા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "સસ્તનોના ઉદ્વિકાસ વિશે ટૂંકમાં માહિતી આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રથમ સસ્તનો છછૂંદર (Shrews) જેવા નાના હતા. તેમના અશ્મિઓ નાના કદના છે. જ્યારે સરીસૃપોનું વર્ચસ્વ ઘટ્યું ત્યારે સસ્તનોએ પૃથ્વી પર કબજો કર્યો. સસ્તનો વધુ બુદ્ધિશાળી હતા અને જોખમ ટાળવામાં સક્ષમ હતા. દક્ષિણ અમેરિકામાં ઘોડા, હિપ્પોપોટેમસ અને રીંછ જેવા સસ્તનો જોવા મળતા હતા, જે ખંડીય વિચલનને કારણે ઉત્તર અમેરિકાના પ્રાણીઓ સાથે ભળી ગયા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સસ્તન = બુદ્ધિશાળી + છછૂંદર જેવા પૂર્વજ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "ઓસ્ટ્રેલોપિથેક્સ (Australopithecus) અને હોમો હેબિલિસ (Homo habilis) વચ્ચેનો તફાવત આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) ઓસ્ટ્રેલોપિથેક્સ 2 mya પૂર્વ આફ્રિકાના ઘાસના મેદાનોમાં રહેતા, તેઓ પથ્થરના હથિયારોથી શિકાર કરતા પણ ફળો ખાતા. (2) હોમો હેબિલિસ પ્રથમ માનવ જેવું સ્વરૂપ હતું. તેમની મગજની ક્ષમતા (Cranial Capacity) 650-800 cc હતી અને તેઓ માંસ ખાતા ન હતા.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઓસ્ટ્રેલો = ફળ ખાનાર. હેબિલિસ = પ્રથમ માનવ (650-800 cc).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "માનવ ઉદ્વિકાસના તબક્કાઓ (Dryopithecus થી Homo sapiens) ક્રમમાં સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 1. ડ્રાયોપિથેક્સ અને રામાપિથેક્સ (15 mya): એપ અને માનવ જેવા. 2. ઓસ્ટ્રેલોપિથેક્સ (2 mya): પથ્થરના હથિયારો. 3. હોમો હેબિલિસ (650-800 cc). 4. હોમો ઇરેક્ટસ (1.5 mya, 900 cc): માંસ ખાતા. 5. નિએન્ડરથલ માનવ (1400 cc): મૃતદેહ દાટતા. 6. હોમો સેપિયન્સ (હિમયુગ 75,000-10,000 વર્ષ પહેલા): આધુનિક માનવ, ખેતી અને સંસ્કૃતિનો વિકાસ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Dr. Ram Au H-E-N-S' (Dryo, Rama, Austra, Habilis, Erectus, Neanderthal, Sapiens).</p></div>"
+    }
+  ]
 }

@@ -654,4 +654,86 @@ var Std12_Biology_3_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1. સાયનોબેક્ટેરિયા એ સ્વયંપોષી સૂક્ષ્મજીવો છે જે જલીય અને સ્થળીય વાતાવરણમાં જોવા મળે છે.<br>2. એનાબિના, નોસ્ટોક અને ઓસિલેટોરિયા વાતાવરણના નાઈટ્રોજનનું સ્થાપન કરી શકે છે.<br>3. ડાંગરના ખેતરોમાં (Paddy fields) સાયનોબેક્ટેરિયા મહત્વના જૈવિક ખાતર તરીકે ઉપયોગી છે.<br>4. તે જમીનમાં કાર્બનિક દ્રવ્યો ઉમેરીને તેની ફળદ્રુપતામાં વધારો કરે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: A-N-O in Paddy: Anabaena, Nostoc, Oscillatoria in Rice fields.</p></div>"
     }
   ]
+},
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "બાયોટેકનોલોજી : સિદ્ધાંતો અને પ્રક્રિયાઓ",
+  "questionType": "મુદ્દાસર પ્રશ્નો (3 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "યુરોપિયન ફેડરેશન ઓફ બાયોટેકનોલોજી (EFB) દ્વારા આપવામાં આવેલી બાયોટેકનોલોજીની વ્યાખ્યા સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> EFB દ્વારા આપવામાં આવેલી વ્યાખ્યા મુજબ, 'નવા ઉત્પાદનો અને સેવાઓ માટે પ્રાકૃતિક વિજ્ઞાન અને સજીવો, કોષો, તેના અંગો તેમજ આણ્વિય અનુરૂપોનું સંયોજન એટલે બાયોટેકનોલોજી'. આ વ્યાખ્યા પરંપરાગત બાયોટેકનોલોજી (જેમ કે દહીં, બ્રેડ બનાવવા) અને આધુનિક આણ્વિય બાયોટેકનોલોજી બંનેનો સમન્વય કરે છે. તે ઉત્પાદન પ્રક્રિયામાં સજીવોના જૈવિક ઘટકોના ઉપયોગ પર ભાર મૂકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: EFB = 'E'very 'F'riend 'B'io (Integration of Natural Science + Molecules).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "આધુનિક બાયોટેકનોલોજીના મુખ્ય બે સિદ્ધાંતો સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) જિનેટિક એન્જિનિયરિંગ: આ ટેકનિક દ્વારા આનુવંશિક દ્રવ્ય (DNA/RNA) માં ફેરફાર કરી તેને યજમાન સજીવમાં દાખલ કરવામાં આવે છે, જેથી યજમાનનો સ્વરૂપ પ્રકાર બદલાય છે. (2) બાયોપ્રોસેસ એન્જિનિયરિંગ: રાસાયણિક ઈજનેરી પ્રક્રિયાઓમાં જંતુમુક્ત વાતાવરણ જાળવીને માત્ર ઇચ્છિત સૂક્ષ્મજીવો કે કોષોની વૃદ્ધિ કરાવી એન્ટિબાયોટિક્સ, રસી કે ઉત્સેચકોનું મોટા પાયે ઉત્પાદન કરવું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: GB (Genetic & Bioprocess) - 'G'enetic થી બદલાય, 'B'ioprocess થી બનાવાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "સજીવના જિનેટિક મોડિફિકેશન (GM) માટેના મૂળભૂત ત્રણ ચરણો જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) ઇચ્છિત જનીન ધરાવતા DNA ની ઓળખ કરવી. (2) ઓળખાયેલા DNA નો યજમાનમાં પ્રવેશ કરાવવો. (3) દાખલ થયેલા DNA ને યજમાનમાં જાળવી રાખવો અને તેની સંતતિઓમાં DNA નું સ્થળાંતર કરાવવું. આ ત્રણેય પ્રક્રિયાઓ ક્લોનિંગ અને સ્થિરતા માટે અનિવાર્ય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: I-I-M (Identification - Introduction - Maintenance).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "પ્રતિબંધક ઉત્સેચકો (Restriction Enzymes) ના પ્રકારો સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પ્રતિબંધક ઉત્સેચકો 'ન્યુક્લિએઝ' વર્ગમાં આવે છે. તેના બે પ્રકાર છે: (1) એક્ઝોન્યુક્લિએઝ: તે DNA ના છેડા પરથી ન્યુક્લિયોટાઇડને દૂર કરે છે. (2) એન્ડોન્યુક્લિએઝ: તે DNA ની અંદર ચોક્કસ સ્થાને કાપ મૂકે છે. દરેક એન્ડોન્યુક્લિએઝ DNA માં વિશિષ્ટ ઓળખ ક્રમ (Recognition sequence) શોધીને ત્યાંથી કાપે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Exo' = Exit (છેડેથી), 'Endo' = Enter (અંદરથી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "પ્રતિબંધક ઉત્સેચક EcoRI ના નામકરણની પદ્ધતિ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> EcoRI માં: 'E' પ્રથમ અક્ષર પ્રજાતિ (Escherichia) માંથી લેવાયેલ છે. 'co' પછીના બે અક્ષર જાતિ (coli) માંથી લેવાયેલ છે. 'R' એ જાત (Strain RY 13) સૂચવે છે. 'I' (રોમન અંક) સૂચવે છે કે બેક્ટેરિયાની તે જાતમાંથી આ ઉત્સેચક કયા ક્રમમાં અલગ કરવામાં આવ્યો હતો. આ રીતે તેનું વૈજ્ઞાનિક નામકરણ થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: E (Genus) + co (Species) + R (Strain) + I (Order).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "DNA પેલિન્ડ્રોમિક શ્રૃંખલા એટલે શું? ઉદાહરણ આપી સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પેલિન્ડ્રોમિક શ્રૃંખલા એટલે DNA નો એવો ક્રમ જે બંને છેડાથી (5' -> 3' અને 3' -> 5') વાંચતા સમાન વંચાય. દા.ત., 5'-GAATTC-3' અને 3'-CTTAAG-5'. પ્રતિબંધક ઉત્સેચકો આ ક્રમ ઓળખીને વિશિષ્ટ જગ્યાએ કાપ મૂકે છે, જેનાથી ચીપકું છેડા (Sticky ends) ઉત્પન્ન થાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'MALAYALAM' જેવું - આગળથી કે પાછળથી વાંચતા સરખું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "જેલ ઇલેક્ટ્રોફોરેસિસ (Gel Electrophoresis) પદ્ધતિનું ટૂંકમાં વર્ણન કરો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> DNA ના ટુકડાઓ ઋણ વીજભારિત હોવાથી તેને વિદ્યુતક્ષેત્રની મદદથી એનોડ (+) તરફ ગતિ કરાવવામાં આવે છે. આ માટે એગેરોઝ જેલનો ઉપયોગ માધ્યમ તરીકે થાય છે. DNA ના ટુકડાઓ તેમના કદ મુજબ છૂટા પડે છે (નાના ટુકડા ઝડપથી આગળ વધે છે). અલગ થયેલા DNA ને ઇથિડિયમ બ્રોમાઈડથી અભિરંજિત કરી UV પ્રકાશમાં જોતા તે ચળકતા નારંગી રંગના દેખાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: DNA (-) દોડે Anode (+) તરફ, 'નાના' જાય 'આગળ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ક્લોનિંગ વાહક (Cloning Vector) ની ત્રણ મુખ્ય લાક્ષણિકતાઓ જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) સ્વયંજનનની ઉત્પત્તિ (ori): આ એવો ક્રમ છે જ્યાંથી સ્વયંજનનની શરૂઆત થાય છે અને નકલોની સંખ્યાનું નિયંત્રણ કરે છે. (2) પસંદગીમાન નિર્શક (Selectable Marker): તે બિન-પરિવર્તિત કોષોને ઓળખવામાં અને દૂર કરવામાં મદદ કરે છે (દા.ત. એન્ટિબાયોટિક રેઝિસ્ટન્સ જનીન). (3) ક્લોનિંગ જગ્યાઓ (Cloning Sites): વિદેશી DNA ને જોડવા માટે વાહકમાં એક જ ઓળખ જગ્યા હોવી જરૂરી છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: O-S-C (Ori, Selectable, Cloning site).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "ઇન્સર્શનલ ઇનએક્ટિવેશન (Insertional Inactivation) પદ્ધતિ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે વિદેશી DNA ને ઉત્સેચક (જેમ કે beta-galactosidase) ના સંકેતન આપતા જનીનની વચ્ચે જોડવામાં આવે, ત્યારે તે જનીન નિષ્ક્રિય થઈ જાય છે. જો રંગહીન સબસ્ટ્રેટ હાજર હોય, તો બિન-પુનઃસંયોજિત વસાહતો વાદળી રંગ આપે છે, જ્યારે પુનઃસંયોજિત (જેમાં જનીન નિષ્ક્રિય થયું છે) વસાહતો કોઈ રંગ આપતી નથી (સફેદ દેખાય છે). આ પદ્ધતિ પસંદગી માટે સરળ છે.</p><hr><p style='color:#d32+2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Blue = No Insert, White = Insert (Recombinant).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વનસ્પતિઓ અને પ્રાણીઓમાં જનીનોના ક્લોનિંગ માટેના વાહકો સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) વનસ્પતિ માટે: એગ્રોબેક્ટેરિયમ ટ્યુમિફેસિયન્સ (Agrobacterium tumefaciens) ના Ti પ્લાઝમિડનો ઉપયોગ થાય છે. તેના રોગકારક જનીનને દૂર કરી ઈચ્છિત જનીન વનસ્પતિમાં દાખલ કરાય છે. (2) પ્રાણી માટે: રીટ્રોવાયરસ (Retrovirus) ને બિન-હાનિકારક બનાવી પ્રાણીકોષોમાં જનીન દાખલ કરવા વપરાય છે. આ વાહકો કુદરતી રીતે જનીન ટ્રાન્સફર કરવાની ક્ષમતા ધરાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Plant -> Agro, Animal -> Retro.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "યજમાનને સક્ષમ (Competent) બનાવવાની 'હીટ શોક' (Heat Shock) પદ્ધતિ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> DNA જલાનુરાગી હોવાથી કોષરસપટલમાંથી પસાર થઈ શકતું નથી. તેથી, બેક્ટેરિયાને દ્વિતીય ધન આયન (Ca2+) ની ચોક્કસ સાંદ્રતા સાથે સારવાર અપાય છે. ત્યારબાદ, પુનઃસંયોજિત DNA ને બરફ પર રાખી, પછી 42°C (હીટ શોક) આપી અને ફરી બરફ પર રાખવામાં આવે છે. આ પ્રક્રિયાથી બેક્ટેરિયા DNA ને સ્વીકારવા સક્ષમ બને છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Ice -> 42°C (Heat) -> Ice (DNA 'ઘૂસી' ગયું!).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "સીધી જનીન સ્થાનાંતરણ પદ્ધતિઓ (Micro-injection અને Biolistics) વર્ણવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) સૂક્ષ્મ-અંતઃક્ષેપણ (Micro-injection): પુનઃસંયોજિત DNA ને સીધું જ પ્રાણીકોષના કોષકેન્દ્રમાં ઇન્જેક્ટ કરવામાં આવે છે. (2) જનીન સ્ફોટક (Biolistics/Gene Gun): વનસ્પતિ કોષો માટે વપરાય છે, જેમાં સોના અથવા ટંગસ્ટનના લઘુત્તમ કણો પર DNA નું આવરણ ચઢાવી તેને ઊંચા વેગથી કોષો પર મારો કરવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Injection = Animal, Gun = Plant.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "PCR (Polymerase Chain Reaction) ના ત્રણ તબક્કાઓ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) વિનૈસર્ગીકરણ (Denaturation): ઊંચા તાપમાને DNA ની બંને શ્રૃંખલા અલગ પડે છે. (2) તાપમાનુશીલન (Annealing): પ્રાઈમર્સ DNA ની પૂરક શ્રૃંખલા સાથે જોડાય છે. (3) વિસ્તરણ (Extension): Taq પોલિમરેઝ ઉત્સેચક દ્વારા ન્યુક્લિયોટાઇડ ઉમેરાય છે અને DNA ની નવી શ્રૃંખલા બને છે. આ રીતે અબજો નકલો બનાવી શકાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: D-A-E (Denaturation, Annealing, Extension).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "અનુપ્રવાહિત પ્રક્રિયા (Downstream Processing) એટલે શું?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બાયોરિએક્ટરમાં ઉત્પાદન પૂર્ણ થયા પછી, નીપજને બજારમાં મોકલતા પહેલા કરવામાં આવતી પ્રક્રિયાઓને અનુપ્રવાહિત પ્રક્રિયા કહે છે. તેમાં મુખ્યત્વે (1) પૃથક્કરણ અને (2) શુદ્ધિકરણનો સમાવેશ થાય છે. આ ઉપરાંત, નીપજમાં યોગ્ય પરિરક્ષકો (Preservatives) ઉમેરવામાં આવે છે અને સખત ગુણવત્તા નિયંત્રણ (Quality Control) ચકાસણી કરવામાં આવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: DSP = Separation + Purification (નીપજ તૈયાર!).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "બાયોરિએક્ટર (Bioreactor) ની ઉપયોગિતા સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બાયોરિએક્ટર એક મોટા વાસણ જેવું છે (100-1000 લિટર), જેમાં કાચા માલનું જૈવિક રીતે વિશિષ્ટ નીપજોમાં રૂપાંતર કરાય છે. તે શ્રેષ્ઠ વૃદ્ધિ માટે અનુકૂળતમ પરિસ્થિતિઓ જેવી કે તાપમાન, pH, સબસ્ટ્રેટ, ક્ષાર, વિટામિન અને ઓક્સિજન પૂરો પાડે છે. સાદા હલાવતા પ્રકારના (Stirred-tank) બાયોરિએક્ટરમાં ઓક્સિજનની પ્રાપ્યતા અને મિશ્રણની સુવિધા હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Reactor = 'Kitchen' for microbes (બધું જ Optimum મળે!).</p></div>"
+    }
+  ]
 }

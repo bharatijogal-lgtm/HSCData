@@ -668,4 +668,71 @@ var Std12_Biology_4_Marks = {
       "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બાયોટેકનોલોજીની મદદથી મોંઘી દવાઓ સજીવો દ્વારા બનાવી શકાય છે. <br>1. **એમ્ફિસેમાની સારવાર:** માનવ પ્રોટીન 'α-1-એન્ટિટ્રિપ્સિન' નો ઉપયોગ એમ્ફિસેમાના નિવારણ માટે થાય છે. <br>2. **રોઝી ગાય (1997):** આ પ્રથમ પારજનીનિક ગાય હતી, જેનું દૂધ માનવ પ્રોટીન 'આલ્ફા-લેક્ટાલબ્યુમિન' થી સભર (2.4 ગ્રામ/લિટર) હતું. <br>3. આ દૂધ કુદરતી ગાયના દૂધ કરતા માનવ શિશુઓ માટે વધુ પોષણક્ષમ અને સંતુલિત આહાર છે. <br>4. ફિનાઈલકેટોન્યુરિયા (PKU) અને સિસ્ટિક ફાઈબ્રોસિસની સારવાર માટે પણ આવા જ પ્રયત્નો ચાલુ છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Rosie = Rich Milk (Protein rich). α-1 = એમ્ફિસેમાનો ઇલાજ.</p></div>"
     }
   ]
+},
+"11": {
+  "chapterName": "પ્રકરણ 11",
+  "chapterTitle": "સજીવો અને વસ્તી",
+  "questionType": "વિસ્તૃત પ્રશ્નો (4 ગુણ)",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વસ્તીના ગુણધર્મો (Population Attributes) સવિસ્તાર સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વસ્તીના મુખ્ય ગુણધર્મો નીચે મુજબ છે: <br>1. <strong>જન્મદર (Birth Rate):</strong> વસ્તીમાં પ્રતિ વ્યક્તિ દીઠ થતો જન્મ. ઉદાહરણ: જો 20 કમળ હોય અને 8 નવા જન્મે, તો જન્મદર 8/20 = 0.4 ફળ/વર્ષ થાય. <br>2. <strong>મૃત્યુદર (Death Rate):</strong> વસ્તીમાં પ્રતિ વ્યક્તિ દીઠ થતું મૃત્યુ. <br>3. <strong>લિંગ પ્રમાણ (Sex Ratio):</strong> વસ્તીમાં નર અને માદાની સંખ્યાની ટકાવારી. <br>4. <strong>વય વિતરણ (Age Distribution):</strong> વસ્તીમાં વિવિધ વયજૂથ (પૂર્વ-પ્રજનન, પ્રજનનક્ષમ, પશ્ચાત-પ્રજનન) ના વ્યક્તિઓની સંખ્યા. તેને વય પિરામિડ દ્વારા દર્શાવાય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'J-M-L-A' યાદ રાખો: J = જન્મદર, M = મૃત્યુદર, L = લિંગ પ્રમાણ, A = Age (વય પિરામિડ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વય પિરામિડ (Age Pyramids) એટલે શું? તેના પ્રકારો આકૃતિ સહ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વસ્તીમાં રહેલી વ્યક્તિઓના વયજૂથના આલેખને વય પિરામિડ કહે છે. તેના ત્રણ પ્રકાર છે: <br>1. <strong>વધતી વસ્તી (Expanding):</strong> પાયો પહોળો હોય (પૂર્વ-પ્રજનન વયના વધુ), વસ્તી સતત વધે. <br>2. <strong>સ્થાયી વસ્તી (Stable):</strong> પૂર્વ-પ્રજનન અને પ્રજનન વયના સજીવો સમાન હોય. પિરામિડ ઘંટ આકારનો બને. <br>3. <strong>ઘટતી વસ્તી (Declining):</strong> પૂર્વ-પ્રજનન વયના સજીવોની સંખ્યા ઓછી હોય. પિરામિડ કુંભ (Urn) આકારનો બને.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'T-B-U' - T: Triangle (વધતી), B: Bell (સ્થાયી), U: Urn (ઘટતી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વસ્તી ગીચતા (Population Density) ને અસર કરતા ચાર પરિબળોની સમજૂતી આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> વસ્તીનું કદ સમય જતાં બદલાય છે, જે 4 પરિબળો પર આધારિત છે: <br>1. <strong>જન્મદર (B):</strong> વસ્તીમાં જન્મેલી વ્યક્તિઓની સંખ્યા (વધારો કરે). <br>2. <strong>મૃત્યુદર (D):</strong> વસ્તીમાં મૃત્યુ પામેલી વ્યક્તિઓની સંખ્યા (ઘટાડો કરે). <br>3. <strong>અંતઃસ્થળાંતરણ (I):</strong> બહારથી વસ્તીમાં આવતા સજીવો (વધારો કરે). <br>4. <strong>બહિઃસ્થળાંતરણ (E):</strong> વસ્તી છોડીને જતા સજીવો (ઘટાડો કરે). <br>સૂત્ર: N(t+1) = N(t) + [(B + I) - (D + E)]</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: B+I વસ્તીમાં 'In' (વધારો) કરે, D+E વસ્તીમાંથી 'Exit' (ઘટાડો) કરે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "ચૂતાઘાતાંકીય વૃદ્ધિ (Exponential Growth) વિશે સવિસ્તાર સમજૂતી આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે સ્ત્રોતો (ખોરાક અને જગ્યા) અમર્યાદિત હોય ત્યારે વસ્તી ખૂબ જ ઝડપથી વધે છે. <br>1. તેને ભૌમિતિક વૃદ્ધિ પણ કહે છે. <br>2. તેનું સૂત્ર: dN/dt = (b - d) × N. <br>3. જો (b-d) = r (પ્રાકૃતિક વધારાનો દર) હોય, તો dN/dt = rN. <br>4. આલેખ 'J' આકારનો મળે છે. <br>5. સંકલિત સ્વરૂપ: N(t) = N(0)e^(rt).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અમર્યાદિત ખોરાક = J-Shape (જેવી રીતે રોકેટ ઉપર જાય!).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "સંભાવ્ય વૃદ્ધિ (Logistic Growth - Verhulst-Pearl) વિશે નોંધ લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કુદરતમાં સ્ત્રોતો મર્યાદિત હોય છે, માટે આ વાસ્તવિક મોડેલ છે. <br>1. કોઈપણ વસ્તી તેની મહત્તમ ક્ષમતા (Carrying Capacity - K) થી વધી શકતી નથી. <br>2. શરૂઆતમાં ધીમી વૃદ્ધિ (Lag phase), પછી ઝડપી (Log phase) અને અંતે સ્થિર (Stationary phase) જોવા મળે છે. <br>3. સૂત્ર: dN/dt = rN [(K - N) / K]. <br>4. આલેખ 'S' આકારનો (Sigmoid) મળે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'K' એટલે કેપેસિટી. S-Shape એટલે સિગ્મોઈડ. (વાસ્તવિક દુનિયામાં S જ સાચું છે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "ભક્ષણ (Predation) વિશે ટૂંકનોંધ લખો અને તેના ફાયદા જણાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ એવી આંતરક્રિયા છે જેમાં એક જાતિ (+ - ભક્ષક) બીજી જાતિ (- - ભક્ષ્ય) ને મારીને ખાય છે. <br><strong>મહત્વ:</strong> <br>1. શક્તિના વહન માટે માર્ગ પૂરો પાડે છે. <br>2. ભક્ષ્યની વસ્તીને નિયંત્રણમાં રાખે છે. <br>3. જાતિ વિવિધતા જાળવી રાખે છે. <br><strong>બચાવ પદ્ધતિ:</strong> કેટલાક સજીવો છદ્માવરણ (Camouflage) અપનાવે છે, જ્યારે મોનાર્ક પતંગિયું ઝેરી રસાયણ ધરાવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભક્ષક એટલે 'કુદરતનો પોલીસ' જે વસ્તીને બેફામ વધતા અટકાવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "સ્પર્ધા (Competition) અને ગૉસનો 'સ્પર્ધક નિષેધનો સિદ્ધાંત' સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જ્યારે નજીકથી સંબંધિત જાતિઓ મર્યાદિત સ્ત્રોતો માટે લડે ત્યારે સ્પર્ધા થાય છે (-/-). <br><strong>ગૉસનો સિદ્ધાંત:</strong> બે નજીકથી સંબંધિત જાતિઓ એક જ સ્ત્રોત માટે કાયમ સહઅસ્તિત્વમાં રહી શકતી નથી, જે નબળી હશે તે નાશ પામશે. <br><strong>મેકઆર્થર:</strong> તેમણે દર્શાવ્યું કે 'સ્ત્રોત વિભાજન' (Resource Partitioning) દ્વારા સ્પર્ધા ટાળી શકાય છે (દા.ત. ફૂદડીઓની 5 જાતિઓ).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ગૉસ - ગોન' (Gause - Gone) જે નબળું છે તે જશે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "પરોપજીવન (Parasitism) અને તેના પ્રકારો ઉદાહરણ સાથે સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જેમાં એકને ફાયદો (+) અને બીજાને નુકસાન (-) થાય છે. <br>1. <strong>બાહ્ય પરોપજીવી:</strong> યજમાનની સપાટી પર રહે. દા.ત. મનુષ્યમાં જુ, કૂતરામાં ઈતરડી, અમરવેલ. <br>2. <strong>અંતઃ પરોપજીવી:</strong> યજમાનના શરીરની અંદર રહે (યકૃત, ફેફસાં). તેઓ જટિલ જીવનચક્ર ધરાવે છે. <br>3. <strong>અંડ પરોપજીવન (Brood Parasitism):</strong> કાગડો અને કોયલ. કોયલ પોતાના ઈંડા કાગડાના માળામાં મૂકે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'Free Food + Free Home' = પરોપજીવી. કોયલ એટલે 'સ્માર્ટ મમ્મી'!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "સહભોજિતા (Commensalism) એટલે શું? તેના ચાર ઉદાહરણો આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ આંતરક્રિયામાં એક જાતિને ફાયદો (+) થાય છે અને બીજી જાતિને કોઈ ફાયદો કે નુકસાન (0) થતું નથી. <br><strong>ઉદાહરણો:</strong> <br>1. આંબાના ઝાડ પર થતી ઓર્કિડ (પરરોહી). <br>2. વ્હેલની પીઠ પર વસતા બાર્નેકલ્સ. <br>3. ગાય/ભેંસની નજીક રહેતા બગલા (Cattle Egrets). <br>4. સમુદ્ર ફૂલ અને ક્લોન માછલી.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'એકને ફાયદો, બીજાને કઈ લેવાદેવા નહીં' (+/0).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "સહોપકારિતા (Mutualism) સમજાવી તેના કોઈ પણ ત્રણ ઉદાહરણ આપો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ ક્રિયામાં બંને જાતિઓને ફાયદો (+/+) થાય છે. <br>1. <strong>લાઈકેન:</strong> ફૂગ અને પ્રકાશસંશ્લેષી લીલ વચ્ચેનું જોડાણ. <br>2. <strong>માયકોરાઈઝા:</strong> ફૂગ અને ઉચ્ચ કક્ષાની વનસ્પતિના મૂળ વચ્ચેનું જોડાણ. <br>3. <strong>પરાગનયન:</strong> વનસ્પતિને પરાગનયન મળે અને પ્રાણીને મધ/ખોરાક મળે. <br>4. <strong>અંજીર અને ભમરી:</strong> અંજીરમાં ભમરી ઈંડા મૂકે અને બદલામાં અંજીરનું પરાગનયન થાય.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'તું મારું કામ કર, હું તારું કરું' (+/+). બંને ખુશ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વસ્તી વૃદ્ધિના નમૂનાઓમાં 'r' (Intrinsic rate of natural increase) નું મહત્વ સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'r' એ વસ્તી વૃદ્ધિ પર જૈવિક અને અજૈવિક પરિબળોની અસરો જાણવા માટેનો મહત્વનો માપદંડ છે. <br>1. 'r' = જન્મદર - મૃત્યુદર. <br>2. નોર્વેના ઉંદર માટે r = 0.015. <br>3. લોટની ઈયળ (Flour beetle) માટે r = 0.12. <br>4. 1981 માં ભારતમાં માનવ વસ્તી માટે r = 0.0205 હતો. <br>જે વસ્તીનો 'r' વધારે તેની વૃદ્ધિ ઝડપી હોય છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'r' એટલે વસ્તીનો 'સ્પીડોમીટર'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "ભૂમધ્ય સામુદ્રિક ઓર્કિડ (Ophrys) માં જોવા મળતું 'લૈંગિક કપટ' (Sexual Deceit) સમજાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આ સહોપકારિતાનું એક અનોખું ઉદાહરણ છે. <br>1. ઓર્કિડ પુષ્પની એક પાંખડી કદ અને રંગમાં માદા મધમાખી જેવી જ દેખાય છે. <br>2. નર મધમાખી તેને માદા સમજી તેની તરફ આકર્ષાય છે અને 'કૂટ મૈથુન' (Pseudo-copulation) કરે છે. <br>3. આ પ્રક્રિયા દરમિયાન પુષ્પની પરાગરજ નર માખી પર ચોંટે છે. <br>4. જ્યારે આ માખી બીજા પુષ્પ પર જાય ત્યારે પરાગનયન થાય છે. અહીં ઉદવિકાસ સાથે ચાલે છે (Co-evolution).</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મેકઅપનો કમાલ' - ફૂલે માદા માખીનો મેકઅપ કર્યો છે!</p></div>"
+    }
+  ]
 }
